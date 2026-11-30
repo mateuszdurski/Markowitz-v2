@@ -1,19 +1,19 @@
 date,ticker,daily_return,direction,known_event
-2015-06-09,CD_Projekt,0.2047,Wzrost,Premiera Wiedźmina 3
+2015-06-09,CD_Projekt,0.2047,Wzrost,Sprzedaż 4 mln Wiedźmin 3
 2020-03-12,PGE,-0.1912,Spadek,Black Thursday COVID
-2020-03-17,PGE,0.1815,Wzrost,Odbicie po Black Thursday COVID
-2020-03-17,Tauron,0.1545,Wzrost,Odbicie po Black Thursday COVID
-2020-06-10,Tauron,0.1587,Wzrost,Spekulacje ws. restrukturyzacji Taurona
-2020-06-18,Tauron,0.1609,Wzrost,Spekulacje ws. restrukturyzacji Taurona
-2020-07-20,Tauron,0.1566,Wzrost,Spekulacje ws. restrukturyzacji Taurona
-2020-07-20,PGE,0.1965,Wzrost,Wzrost cen energii na rynkach hurtowych
-2020-09-25,PGE,0.1685,Wzrost,Wzrost cen energii na rynkach hurtowych
-2020-09-25,Tauron,0.1998,Wzrost,Wzrost cen energii na rynkach hurtowych
-2020-11-09,PGE,0.1522,Wzrost,Ogłoszenie szczepionki Pfizer/BioNTech
-2021-01-28,CD_Projekt,0.1558,Wzrost,Short squeeze — efekt WallStreetBets
-2021-01-29,CD_Projekt,-0.1638,Spadek,Korekta po short squeeze
+2020-03-17,PGE,0.1815,Wzrost,Odbicie po Black Thursday
+2020-03-17,Tauron,0.1545,Wzrost,Odbicie po Black Thursday
+2020-06-10,Tauron,0.1587,Wzrost,Restrukturyzacja górnictwa
+2020-06-18,Tauron,0.1609,Wzrost,Wydzielenie aktywów węglowych
+2020-07-20,Tauron,0.1566,Wzrost,Plany konsolidacji energetyki
+2020-07-20,PGE,0.1965,Wzrost,Plany konsolidacji energetyki
+2020-09-25,PGE,0.1685,Wzrost,Porozumienie ws. górnictwa
+2020-09-25,Tauron,0.1998,Wzrost,Porozumienie ws. górnictwa
+2020-11-09,PGE,0.1522,Wzrost,Szczepionka Pfizer/BioNTech
+2021-01-28,CD_Projekt,0.1558,Wzrost,Spekulacje i zamykanie shortów
+2021-01-29,CD_Projekt,-0.1638,Spadek,Korekta po rajdzie kursu
 2022-02-24,PKOBP,-0.1682,Spadek,Inwazja Rosji na Ukrainę
-2022-02-28,PGE,0.1516,Wzrost,Odbicie po inwazji Rosji na Ukrainę
-2022-03-02,PGE,0.1567,Wzrost,Odbicie po inwazji Rosji na Ukrainę
-2023-07-17,Tauron,0.224,Wzrost,Oferta przejęcia Taurona przez PGE/PKN Orlen
-2023-08-11,Budimex,0.1597,Wzrost,Wyniki finansowe powyżej oczekiwań
+2022-02-28,PGE,0.1516,Wzrost,Wzrost cen węgla
+2022-03-02,PGE,0.1567,Wzrost,Wzrost cen surowców energetycznych
+2023-07-17,Tauron,0.224,Wzrost,Oferta zakupu aktywów (NABE)
+2023-08-11,Budimex,0.1597,Wzrost,Włączenie do MSCI Poland

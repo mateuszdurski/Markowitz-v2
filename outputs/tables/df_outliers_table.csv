@@ -1,19 +1,19 @@
 date,ticker,ret_pct,direction,known_event
-2023-08-11,Budimex,15.97,Wzrost,Wyniki finansowe powyżej oczekiwań
-2015-06-09,CD_Projekt,20.47,Wzrost,Premiera Wiedźmina 3
-2021-01-28,CD_Projekt,15.58,Wzrost,Short squeeze — efekt WallStreetBets
-2021-01-29,CD_Projekt,-16.38,Spadek,Korekta po short squeeze
+2023-08-11,Budimex,15.97,Wzrost,Włączenie do MSCI Poland
+2015-06-09,CD_Projekt,20.47,Wzrost,Sprzedaż 4 mln Wiedźmin 3
+2021-01-28,CD_Projekt,15.58,Wzrost,Spekulacje i zamykanie shortów
+2021-01-29,CD_Projekt,-16.38,Spadek,Korekta po rajdzie kursu
 2020-03-12,PGE,-19.12,Spadek,Black Thursday COVID
-2020-03-17,PGE,18.15,Wzrost,Odbicie po Black Thursday COVID
-2020-07-20,PGE,19.650000000000002,Wzrost,Wzrost cen energii na rynkach hurtowych
-2020-09-25,PGE,16.85,Wzrost,Wzrost cen energii na rynkach hurtowych
-2020-11-09,PGE,15.22,Wzrost,Ogłoszenie szczepionki Pfizer/BioNTech
-2022-02-28,PGE,15.160000000000002,Wzrost,Odbicie po inwazji Rosji na Ukrainę
-2022-03-02,PGE,15.67,Wzrost,Odbicie po inwazji Rosji na Ukrainę
+2020-03-17,PGE,18.15,Wzrost,Odbicie po Black Thursday
+2020-07-20,PGE,19.650000000000002,Wzrost,Plany konsolidacji energetyki
+2020-09-25,PGE,16.85,Wzrost,Porozumienie ws. górnictwa
+2020-11-09,PGE,15.22,Wzrost,Szczepionka Pfizer/BioNTech
+2022-02-28,PGE,15.160000000000002,Wzrost,Wzrost cen węgla
+2022-03-02,PGE,15.67,Wzrost,Wzrost cen surowców energetycznych
 2022-02-24,PKOBP,-16.82,Spadek,Inwazja Rosji na Ukrainę
-2020-03-17,Tauron,15.45,Wzrost,Odbicie po Black Thursday COVID
-2020-06-10,Tauron,15.870000000000001,Wzrost,Spekulacje ws. restrukturyzacji Taurona
-2020-06-18,Tauron,16.09,Wzrost,Spekulacje ws. restrukturyzacji Taurona
-2020-07-20,Tauron,15.659999999999998,Wzrost,Spekulacje ws. restrukturyzacji Taurona
-2020-09-25,Tauron,19.98,Wzrost,Wzrost cen energii na rynkach hurtowych
-2023-07-17,Tauron,22.400000000000002,Wzrost,Oferta przejęcia Taurona przez PGE/PKN Orlen
+2020-03-17,Tauron,15.45,Wzrost,Odbicie po Black Thursday
+2020-06-10,Tauron,15.870000000000001,Wzrost,Restrukturyzacja górnictwa
+2020-06-18,Tauron,16.09,Wzrost,Wydzielenie aktywów węglowych
+2020-07-20,Tauron,15.659999999999998,Wzrost,Plany konsolidacji energetyki
+2020-09-25,Tauron,19.98,Wzrost,Porozumienie ws. górnictwa
+2023-07-17,Tauron,22.400000000000002,Wzrost,Oferta zakupu aktywów (NABE)
