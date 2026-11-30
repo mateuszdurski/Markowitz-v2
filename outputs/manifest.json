@@ -1,0 +1,55 @@
+{
+  "figures": [
+    "kursy_akcji_normal.png",
+    "spolki_vs_benchmark.png",
+    "ceny_regimes.png",
+    "histogramy_zwrotow.png",
+    "boxplot_zwroty.png",
+    "histogramy_outliery.png",
+    "korelacje_heatmapa.png",
+    "rolling_corr_orlen_epol.png",
+    "rolling_corr_pge_tauron.png",
+    "korelacje_rezimy.png",
+    "drawdown_underwater.png",
+    "rolling_vol_60.png",
+    "bubble_ryzyko_zwrot.png",
+    "wklad_ryzyka_1N.png",
+    "skumulowane_zwroty.png",
+    "rolling_beta.png"
+  ],
+  "tables": [
+    "df_stats",
+    "ranking_sharpe",
+    "ranking_max_drawdown",
+    "sektor_stats",
+    "df_jb",
+    "df_outliers_table",
+    "korelacje_pelny_okres",
+    "korelacje_grupy_rezimy",
+    "korelacje_pre_covid",
+    "korelacje_covid",
+    "korelacje_post_covid",
+    "df_drawdown",
+    "zmiennosc_rezimy",
+    "df_var",
+    "wklad_ryzyka_1N",
+    "skumulowane_zwroty_podsumowanie",
+    "df_beta"
+  ],
+  "dane": {
+    "okres": [
+      "2015-01-05",
+      "2025-12-30"
+    ],
+    "spolki": [
+      "Orlen",
+      "PGE",
+      "Tauron",
+      "PKOBP",
+      "Dino",
+      "CD_Projekt",
+      "Budimex"
+    ],
+    "benchmark": "EPOL (NYSE, USD) przeliczony na PLN kursem NBP"
+  }
+}
