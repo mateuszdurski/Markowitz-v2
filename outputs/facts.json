@@ -1,287 +1,88 @@
 {
-  "blok1": {
-    "sektor_stats": {
-      "Consumer": {
-        "Zwrot_roczny": 0.3369,
-        "Wol_roczna": 0.3586,
-        "Sharpe_raw": 0.9395
-      },
-      "Tech": {
-        "Zwrot_roczny": 0.3375,
-        "Wol_roczna": 0.4256,
-        "Sharpe_raw": 0.7929
-      },
-      "Budownictwo": {
-        "Zwrot_roczny": 0.2557,
-        "Wol_roczna": 0.3474,
-        "Sharpe_raw": 0.7359
-      },
-      "Finanse": {
-        "Zwrot_roczny": 0.1581,
-        "Wol_roczna": 0.3239,
-        "Sharpe_raw": 0.4881
-      },
-      "Energia": {
-        "Zwrot_roczny": 0.1056,
-        "Wol_roczna": 0.3842,
-        "Sharpe_raw": 0.2901
-      }
-    }
+  "start": "2017-04-20",
+  "end": "2025-12-30",
+  "n_obs": 2209,
+  "n_nan_rows_dropped": 2,
+  "nan_rows_dropped_dates": [
+    "2017-05-24",
+    "2017-05-25"
+  ],
+  "zero_all_days": 40,
+  "wibor_n_obs": 2189,
+  "wibor_ohlc_differing_rows": 0,
+  "rf_full": 0.033699954317039746,
+  "rf_by_regime": {
+    "Pre-COVID": 0.017175139664804474,
+    "COVID": 0.005062820512820513,
+    "Post-COVID": 0.058808358208955226
   },
-  "blok3": {
-    "jb_stat": {
-      "PGE": 5369.5,
-      "Tauron": 5205.7,
-      "PKOBP": 3059.6,
-      "CD_Projekt": 2532.0,
-      "Dino": 1706.9,
-      "Budimex": 1194.4,
-      "Orlen": 578.1
-    },
-    "normalne_spolki": []
+  "lw_shrinkage": 0.016040283562380155,
+  "mc_n_sim": 10000,
+  "mc_seed": 42,
+  "mc_weights": "Dirichlet(1,...,1)",
+  "mc_minvol": {
+    "ret": 0.2251100074783328,
+    "vol": 0.2151216211504638,
+    "sharpe": 0.8897759887529575
   },
-  "blok4": {
-    "korelacja_z_EPOL_pelny_okres": {
-      "Orlen": 0.452,
-      "PGE": 0.399,
-      "Tauron": 0.35,
-      "PGE_Tauron": 0.709
-    },
-    "per_rezim": {
-      "Pre-COVID": {
-        "Sesji": 1330,
-        "Sesji Dino": 743,
-        "Energia vs reszta": 0.167,
-        "Reszta vs reszta": 0.143,
-        "Wewnątrz energii": 0.296
-      },
-      "COVID": {
-        "Sesji": 467,
-        "Sesji Dino": 467,
-        "Energia vs reszta": 0.228,
-        "Reszta vs reszta": 0.159,
-        "Wewnątrz energii": 0.518
-      },
-      "Post-COVID": {
-        "Sesji": 999,
-        "Sesji Dino": 999,
-        "Energia vs reszta": 0.222,
-        "Reszta vs reszta": 0.24,
-        "Wewnątrz energii": 0.528
-      }
-    },
-    "covid_bez_marca_2020": {
-      "sesji": 445,
-      "energia_reszta": 0.171,
-      "reszta_reszta": 0.087,
-      "wewnatrz_energii": 0.479
-    }
+  "mc_maxsharpe": {
+    "ret": 0.2747052169083083,
+    "vol": 0.24229414267519953,
+    "sharpe": 0.9946805148911141
   },
-  "blok5": {
-    "max_drawdown": {
-      "Orlen": -0.6919,
-      "PGE": -0.8588,
-      "Tauron": -0.8312,
-      "PKOBP": -0.5843,
-      "Dino": -0.3735,
-      "CD_Projekt": -0.8243,
-      "Budimex": -0.588
-    },
-    "nieodrobione": [
-      "PGE",
-      "CD_Projekt"
-    ],
-    "zmiennosc_rezimy_pct": {
-      "Orlen": {
-        "Pre-COVID": 30.3,
-        "COVID": 38.4,
-        "Post-COVID": 30.8
-      },
-      "PGE": {
-        "Pre-COVID": 31.9,
-        "COVID": 56.8,
-        "Post-COVID": 40.8
-      },
-      "Tauron": {
-        "Pre-COVID": 32.6,
-        "COVID": 52.6,
-        "Post-COVID": 40.8
-      },
-      "PKOBP": {
-        "Pre-COVID": 26.7,
-        "COVID": 37.0,
-        "Post-COVID": 34.3
-      },
-      "Dino": {
-        "Pre-COVID": 34.8,
-        "COVID": 39.5,
-        "Post-COVID": 33.5
-      },
-      "CD_Projekt": {
-        "Pre-COVID": 37.1,
-        "COVID": 54.7,
-        "Post-COVID": 39.9
-      },
-      "Budimex": {
-        "Pre-COVID": 31.3,
-        "COVID": 36.3,
-        "Post-COVID": 36.9
-      }
-    },
-    "var_cvar": {
-      "Orlen": {
-        "N": 2796,
-        "VaR 95% hist.": -0.0334,
-        "VaR 95% normalny": -0.0333,
-        "CVaR 95% hist.": -0.0451,
-        "CVaR/VaR": 1.3509,
-        "Najgorszy dzień": -0.0963
-      },
-      "PGE": {
-        "N": 2796,
-        "VaR 95% hist.": -0.0403,
-        "VaR 95% normalny": -0.0429,
-        "CVaR 95% hist.": -0.055,
-        "CVaR/VaR": 1.3638,
-        "Najgorszy dzień": -0.1912
-      },
-      "Tauron": {
-        "N": 2796,
-        "VaR 95% hist.": -0.0383,
-        "VaR 95% normalny": -0.0419,
-        "CVaR 95% hist.": -0.0517,
-        "CVaR/VaR": 1.3486,
-        "Najgorszy dzień": -0.1365
-      },
-      "PKOBP": {
-        "N": 2796,
-        "VaR 95% hist.": -0.0297,
-        "VaR 95% normalny": -0.0329,
-        "CVaR 95% hist.": -0.0441,
-        "CVaR/VaR": 1.4842,
-        "Najgorszy dzień": -0.1682
-      },
-      "Dino": {
-        "N": 2209,
-        "VaR 95% hist.": -0.0334,
-        "VaR 95% normalny": -0.0358,
-        "CVaR 95% hist.": -0.0499,
-        "CVaR/VaR": 1.4953,
-        "Najgorszy dzień": -0.1379
-      },
-      "CD_Projekt": {
-        "N": 2796,
-        "VaR 95% hist.": -0.0403,
-        "VaR 95% normalny": -0.0428,
-        "CVaR 95% hist.": -0.0606,
-        "CVaR/VaR": 1.5028,
-        "Najgorszy dzień": -0.1638
-      },
-      "Budimex": {
-        "N": 2796,
-        "VaR 95% hist.": -0.0333,
-        "VaR 95% normalny": -0.035,
-        "CVaR 95% hist.": -0.047,
-        "CVaR/VaR": 1.4086,
-        "Najgorszy dzień": -0.099
-      }
-    }
+  "opt_MVP (klasyczna)": {
+    "ret": 0.21843373029380836,
+    "vol": 0.21434018799128535,
+    "sharpe": 0.8618718575738094
   },
-  "blok6": {
-    "wklad_ryzyka_1N": {
-      "A_7_spolek_od_IPO_Dino": {
-        "obs": 2209,
-        "zmiennosc_portfela": 0.2289,
-        "waga_energii": 0.4286,
-        "wklad_energii_w_wariancje": 0.5183,
-        "stosunek": 1.209
-      },
-      "B_6_spolek_pelny_okres": {
-        "obs": 2796,
-        "zmiennosc_portfela": 0.2324,
-        "waga_energii": 0.5,
-        "wklad_energii_w_wariancje": 0.5785,
-        "stosunek": 1.157
-      }
-    },
-    "skumulowane": {
-      "Energia (1/3 każda)": {
-        "Wartość końcowa": 191.0968,
-        "CAGR": 0.0601,
-        "Zmienność": 0.3086,
-        "Max DD": -0.7333
-      },
-      "Reszta (1/3 każda)": {
-        "Wartość końcowa": 1144.0991,
-        "CAGR": 0.2457,
-        "Zmienność": 0.2475,
-        "Max DD": -0.3959
-      },
-      "Portfel 1/N (6 spółek)": {
-        "Wartość końcowa": 534.0566,
-        "CAGR": 0.163,
-        "Zmienność": 0.2324,
-        "Max DD": -0.4294
-      },
-      "EPOL (PLN)": {
-        "Wartość końcowa": 200.1839,
-        "CAGR": 0.0646,
-        "Zmienność": 0.2648,
-        "Max DD": -0.4993
-      }
-    }
+  "opt_MSR (klasyczna)": {
+    "ret": 0.27350229718265556,
+    "vol": 0.23707854211688575,
+    "sharpe": 1.011489022685938
   },
-  "blok7": {
-    "beta": {
-      "Orlen": {
-        "Beta (całość)": 0.56,
-        "R²": 0.205,
-        "Beta Pre-COVID": 0.541,
-        "Beta COVID": 0.634,
-        "Beta Post-COVID": 0.531
-      },
-      "PGE": {
-        "Beta (całość)": 0.626,
-        "R²": 0.159,
-        "Beta Pre-COVID": 0.493,
-        "Beta COVID": 0.903,
-        "Beta Post-COVID": 0.562
-      },
-      "Tauron": {
-        "Beta (całość)": 0.542,
-        "R²": 0.123,
-        "Beta Pre-COVID": 0.49,
-        "Beta COVID": 0.732,
-        "Beta Post-COVID": 0.469
-      },
-      "PKOBP": {
-        "Beta (całość)": 0.684,
-        "R²": 0.313,
-        "Beta Pre-COVID": 0.604,
-        "Beta COVID": 0.719,
-        "Beta Post-COVID": 0.723
-      },
-      "Dino": {
-        "Beta (całość)": 0.386,
-        "R²": 0.085,
-        "Beta Pre-COVID": 0.368,
-        "Beta COVID": 0.449,
-        "Beta Post-COVID": 0.358
-      },
-      "CD_Projekt": {
-        "Beta (całość)": 0.445,
-        "R²": 0.077,
-        "Beta Pre-COVID": 0.407,
-        "Beta COVID": 0.588,
-        "Beta Post-COVID": 0.396
-      },
-      "Budimex": {
-        "Beta (całość)": 0.291,
-        "R²": 0.049,
-        "Beta Pre-COVID": 0.296,
-        "Beta COVID": 0.27,
-        "Beta Post-COVID": 0.298
-      }
-    }
-  }
+  "opt_MVP (Ledoit-Wolf)": {
+    "ret": 0.2183753732354532,
+    "vol": 0.21358000902652888,
+    "sharpe": 0.8646662192783914
+  },
+  "opt_MSR (Ledoit-Wolf)": {
+    "ret": 0.2730750160702308,
+    "vol": 0.2361847849441703,
+    "sharpe": 1.0135075458386318
+  },
+  "frontier_n_points": 50,
+  "frontier_klasyczna": {
+    "ret_min": 0.21843373029380836,
+    "ret_max": 0.3368814393463674,
+    "risk_min": 0.21434018799128535,
+    "risk_max": 0.3585677605300136
+  },
+  "frontier_Ledoit-Wolf": {
+    "ret_min": 0.2183753732354532,
+    "ret_max": 0.3368814393463674,
+    "risk_min": 0.21358000902652888,
+    "risk_max": 0.35897298582478177
+  },
+  "q2_targets": [
+    0.22,
+    0.25,
+    0.28,
+    0.31
+  ],
+  "q2_energy_share": [
+    0.28164987789579876,
+    0.1556451754893913,
+    0.0845546177567527,
+    8.94913725287115e-17
+  ],
+  "q2_energy_share_1N": 0.42857142857142855,
+  "q2_max_diff_lw_pp": 0.060596354066047575,
+  "q1_mvp_risk_gap_pp": 1.489611770765359,
+  "q1_msr_sharpe_gap": 0.013323360674737161,
+  "q1_max_risk_gap_pp": 0.8670060883000985,
+  "q1_max_gap_at_return": 0.24800421957594193,
+  "q1_common_return_range": [
+    0.24800421957594193,
+    0.3368814393463674
+  ]
 }
