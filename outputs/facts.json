@@ -84,5 +84,151 @@
   "q1_common_return_range": [
     0.24800421957594193,
     0.3368814393463674
-  ]
+  ],
+  "compare_1n_rebalancing": "stałe wagi, rebalansowanie dzienne (konwencja modelu Markowitza), in-sample, bez kosztów",
+  "compare_1/N (równe wagi)": {
+    "ret": 0.19236031645956597,
+    "risk": 0.22885363833730563,
+    "sharpe": 0.6932831100927394,
+    "energy_share": 0.42857142857142855
+  },
+  "compare_MVP (klasyczna)": {
+    "ret": 0.21843373029380836,
+    "risk": 0.21434018799128535,
+    "sharpe": 0.8618718575738094,
+    "energy_share": 0.2882284612394438
+  },
+  "compare_MSR (klasyczna)": {
+    "ret": 0.27350229718265556,
+    "risk": 0.23707854211688575,
+    "sharpe": 1.011489022685938,
+    "energy_share": 0.09416525288936987
+  },
+  "oos_static | Pre-COVID (estymacja, in-sample) | 1/N (równe wagi)": {
+    "n": 743,
+    "ret": 0.0445122478344741,
+    "cagr": 0.028521233977990113,
+    "risk": 0.18095474316974863,
+    "sharpe": 0.15107152037471291,
+    "rf": 0.017175139664804474
+  },
+  "oos_static | Pre-COVID (estymacja, in-sample) | MVP (Pre-COVID)": {
+    "n": 743,
+    "ret": 0.0544657553349119,
+    "cagr": 0.04009898689166724,
+    "risk": 0.17399718750613025,
+    "sharpe": 0.21431734733524707,
+    "rf": 0.017175139664804474
+  },
+  "oos_static | Pre-COVID (estymacja, in-sample) | MSR (Pre-COVID)": {
+    "n": 743,
+    "ret": 0.5182284902795615,
+    "cagr": 0.6138526737333418,
+    "risk": 0.28035771041626717,
+    "sharpe": 1.7871930465932515,
+    "rf": 0.017175139664804474
+  },
+  "oos_static | Pre-COVID (estymacja, in-sample) | EPOL (odniesienie)": {
+    "n": 743,
+    "ret": -0.05943339567187279,
+    "cagr": -0.07597800409082833,
+    "risk": 0.19786836955566173,
+    "sharpe": -0.3871691847904309,
+    "rf": 0.017175139664804474
+  },
+  "oos_static | test: COVID | 1/N (równe wagi)": {
+    "n": 467,
+    "ret": 0.35495749825956113,
+    "cagr": 0.368665177331142,
+    "risk": 0.28596441494950975,
+    "sharpe": 1.2235602034907682,
+    "rf": 0.005062820512820513
+  },
+  "oos_static | test: COVID | MVP (Pre-COVID)": {
+    "n": 467,
+    "ret": 0.3496728699423088,
+    "cagr": 0.3676968781996379,
+    "risk": 0.26908699142232034,
+    "sharpe": 1.28066409902602,
+    "rf": 0.005062820512820513
+  },
+  "oos_static | test: COVID | MSR (Pre-COVID)": {
+    "n": 467,
+    "ret": 0.31545195248458185,
+    "cagr": 0.2816886997823673,
+    "risk": 0.3665582914178008,
+    "sharpe": 0.8467660921574457,
+    "rf": 0.005062820512820513
+  },
+  "oos_static | test: COVID | EPOL (odniesienie)": {
+    "n": 467,
+    "ret": 0.19919399008622293,
+    "cagr": 0.1581997242278248,
+    "risk": 0.32304346058563915,
+    "sharpe": 0.600944433982554,
+    "rf": 0.005062820512820513
+  },
+  "oos_static | test: Post-COVID | 1/N (równe wagi)": {
+    "n": 999,
+    "ret": 0.2263124997306826,
+    "cagr": 0.22101150285551374,
+    "risk": 0.2307081393314435,
+    "sharpe": 0.7260434851025563,
+    "rf": 0.058808358208955226
+  },
+  "oos_static | test: Post-COVID | MVP (Pre-COVID)": {
+    "n": 999,
+    "ret": 0.23160301784836593,
+    "cagr": 0.22736084518279398,
+    "risk": 0.23094145021833823,
+    "sharpe": 0.7482184747521331,
+    "rf": 0.058808358208955226
+  },
+  "oos_static | test: Post-COVID | MSR (Pre-COVID)": {
+    "n": 999,
+    "ret": 0.11471497392780428,
+    "cagr": 0.07486039348811135,
+    "risk": 0.2916817459041094,
+    "sharpe": 0.19166991594060326,
+    "rf": 0.058808358208955226
+  },
+  "oos_static | test: Post-COVID | EPOL (odniesienie)": {
+    "n": 999,
+    "ret": 0.18148895905748438,
+    "cagr": 0.149181904265399,
+    "risk": 0.29178485100173546,
+    "sharpe": 0.42044883559701834,
+    "rf": 0.058808358208955226
+  },
+  "oos_static_convention": "stałe wagi z okna Pre-COVID, rebalansowanie dzienne, bez kosztów; Sharpe z Rf okna; EPOL w PLN jako odniesienie",
+  "oos_static_q1_diff | Pre-COVID (estymacja, in-sample) | MVP": {
+    "risk_diff_pp": 1.4623452411587272,
+    "cagr_diff_pp": 12.787323078720059,
+    "sharpe_diff": 0.6123146128667617
+  },
+  "oos_static_q1_diff | Pre-COVID (estymacja, in-sample) | MSR": {
+    "risk_diff_pp": 3.1930569299731815e-09,
+    "cagr_diff_pp": 7.92221843681773e-09,
+    "sharpe_diff": 4.440892098500626e-16
+  },
+  "oos_static_q1_diff | test: COVID | MVP": {
+    "risk_diff_pp": -0.8177920387462512,
+    "cagr_diff_pp": -5.6127919831926665,
+    "sharpe_diff": -0.1286684321853202
+  },
+  "oos_static_q1_diff | test: COVID | MSR": {
+    "risk_diff_pp": 4.741561032695074e-08,
+    "cagr_diff_pp": -2.4740687276647577e-07,
+    "sharpe_diff": -5.883239229120818e-09
+  },
+  "oos_static_q1_diff | test: Post-COVID | MVP": {
+    "risk_diff_pp": 2.073135086110367,
+    "cagr_diff_pp": 1.430706931269743,
+    "sharpe_diff": 0.004456422102025792
+  },
+  "oos_static_q1_diff | test: Post-COVID | MSR": {
+    "risk_diff_pp": 1.2800038806659586e-08,
+    "cagr_diff_pp": 1.3539036558540829e-08,
+    "sharpe_diff": 4.733985425886544e-10
+  }
 }
