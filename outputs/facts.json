@@ -230,5 +230,181 @@
     "risk_diff_pp": 1.2800038806659586e-08,
     "cagr_diff_pp": 1.3539036558540829e-08,
     "sharpe_diff": 4.733985425886544e-10
-  }
+  },
+  "oos_roll | Cały test | 1/N (równe wagi)": {
+    "n": 1453,
+    "ret": 0.28820628230278456,
+    "cagr": 0.29671724598147753,
+    "risk": 0.23806402239648927,
+    "sharpe": 1.0343777658588553,
+    "rf": 0.0419581506849315
+  },
+  "oos_roll | Cały test | MVP (kroczące)": {
+    "n": 1453,
+    "ret": 0.3127859246108997,
+    "cagr": 0.33290248635082786,
+    "risk": 0.22496430041557006,
+    "sharpe": 1.2038700070441217,
+    "rf": 0.0419581506849315
+  },
+  "oos_roll | Cały test | MSR (kroczące)": {
+    "n": 1453,
+    "ret": 0.27326047749223464,
+    "cagr": 0.2663300174394678,
+    "risk": 0.27254709913471564,
+    "sharpe": 0.8486691934775432,
+    "rf": 0.0419581506849315
+  },
+  "oos_roll | Cały test | MVP bez energii (kroczące)": {
+    "n": 1453,
+    "ret": 0.2926999876689391,
+    "cagr": 0.3022294250999267,
+    "risk": 0.23875986100394667,
+    "sharpe": 1.0501842140872368,
+    "rf": 0.0419581506849315
+  },
+  "oos_roll | Cały test | MSR bez energii (kroczące)": {
+    "n": 1453,
+    "ret": 0.2808507089263492,
+    "cagr": 0.27299789910498307,
+    "risk": 0.28103587794912904,
+    "sharpe": 0.8500429197323347,
+    "rf": 0.0419581506849315
+  },
+  "oos_roll | Cały test | EPOL (odniesienie)": {
+    "n": 1453,
+    "ret": 0.22616194269615886,
+    "cagr": 0.204404761755276,
+    "risk": 0.28380203821509226,
+    "sharpe": 0.6490573259083507,
+    "rf": 0.0419581506849315
+  },
+  "oos_roll | COVID (część testu) | 1/N (równe wagi)": {
+    "n": 454,
+    "ret": 0.42439986994492096,
+    "cagr": 0.48024282717961353,
+    "risk": 0.2535528840970394,
+    "sharpe": 1.6552989273861134,
+    "rf": 0.004694052863436124
+  },
+  "oos_roll | COVID (część testu) | MVP (kroczące)": {
+    "n": 454,
+    "ret": 0.4284289629444477,
+    "cagr": 0.49437980296752504,
+    "risk": 0.23045808983916086,
+    "sharpe": 1.8386636389147402,
+    "rf": 0.004694052863436124
+  },
+  "oos_roll | COVID (część testu) | MSR (kroczące)": {
+    "n": 454,
+    "ret": 0.2935559317371459,
+    "cagr": 0.2830083179404743,
+    "risk": 0.29821840236330005,
+    "sharpe": 0.9686252645194181,
+    "rf": 0.004694052863436124
+  },
+  "oos_roll | COVID (część testu) | MVP bez energii (kroczące)": {
+    "n": 454,
+    "ret": 0.4098821977740262,
+    "cagr": 0.46840246841476385,
+    "risk": 0.2260725744754474,
+    "sharpe": 1.7922923461668965,
+    "rf": 0.004694052863436124
+  },
+  "oos_roll | COVID (część testu) | MSR bez energii (kroczące)": {
+    "n": 454,
+    "ret": 0.2935560767770154,
+    "cagr": 0.2830085050888014,
+    "risk": 0.29821839949643,
+    "sharpe": 0.9686257601856565,
+    "rf": 0.004694052863436124
+  },
+  "oos_roll | COVID (część testu) | EPOL (odniesienie)": {
+    "n": 454,
+    "ret": 0.32446218642971775,
+    "cagr": 0.33544359921647415,
+    "risk": 0.2655988284322158,
+    "sharpe": 1.2039515966761523,
+    "rf": 0.004694052863436124
+  },
+  "oos_roll | Post-COVID (część testu) | 1/N (równe wagi)": {
+    "n": 999,
+    "ret": 0.2263124997306826,
+    "cagr": 0.22101150285551374,
+    "risk": 0.2307081393314435,
+    "sharpe": 0.7260434851025563,
+    "rf": 0.058808358208955226
+  },
+  "oos_roll | Post-COVID (część testu) | MVP (kroczące)": {
+    "n": 999,
+    "ret": 0.2602314307135716,
+    "cagr": 0.2654033596948504,
+    "risk": 0.2224609161007212,
+    "sharpe": 0.9054312822006911,
+    "rf": 0.058808358208955226
+  },
+  "oos_roll | Post-COVID (część testu) | MSR (kroczące)": {
+    "n": 999,
+    "ret": 0.2640371179054582,
+    "cagr": 0.258822312760824,
+    "risk": 0.260200844844023,
+    "sharpe": 0.7887321035391989,
+    "rf": 0.058808358208955226
+  },
+  "oos_roll | Post-COVID (część testu) | MVP bez energii (kroczące)": {
+    "n": 999,
+    "ret": 0.2394460103038645,
+    "cagr": 0.23306011486662737,
+    "risk": 0.24434451579362748,
+    "sharpe": 0.7392744277816131,
+    "rf": 0.058808358208955226
+  },
+  "oos_roll | Post-COVID (część testu) | MSR bez energii (kroczące)": {
+    "n": 999,
+    "ret": 0.27507669791113143,
+    "cagr": 0.2684743851463629,
+    "risk": 0.27302401638544727,
+    "sharpe": 0.7921220358756094,
+    "rf": 0.058808358208955226
+  },
+  "oos_roll | Post-COVID (część testu) | EPOL (odniesienie)": {
+    "n": 999,
+    "ret": 0.18148895905748438,
+    "cagr": 0.149181904265399,
+    "risk": 0.29178485100173546,
+    "sharpe": 0.42044883559701834,
+    "rf": 0.058808358208955226
+  },
+  "oos_roll_q1_diff | Cały test | MVP": {
+    "risk_diff_pp": 1.379556058837661,
+    "cagr_diff_pp": -3.067306125090119,
+    "sharpe_diff": -0.1536857929568849
+  },
+  "oos_roll_q1_diff | Cały test | MSR": {
+    "risk_diff_pp": 0.84887788144134,
+    "cagr_diff_pp": 0.6667881665515241,
+    "sharpe_diff": 0.0013737262547914852
+  },
+  "oos_roll_q1_diff | COVID (część testu) | MVP": {
+    "risk_diff_pp": -0.4385515363713455,
+    "cagr_diff_pp": -2.597733455276119,
+    "sharpe_diff": -0.046371292747843684
+  },
+  "oos_roll_q1_diff | COVID (część testu) | MSR": {
+    "risk_diff_pp": -2.8668700746692366e-07,
+    "cagr_diff_pp": 1.8714832705768458e-05,
+    "sharpe_diff": 4.95666238387038e-07
+  },
+  "oos_roll_q1_diff | Post-COVID (część testu) | MVP": {
+    "risk_diff_pp": 2.1883599692906293,
+    "cagr_diff_pp": -3.234324482822304,
+    "sharpe_diff": -0.16615685441907802
+  },
+  "oos_roll_q1_diff | Post-COVID (część testu) | MSR": {
+    "risk_diff_pp": 1.282317154142426,
+    "cagr_diff_pp": 0.965207238553889,
+    "sharpe_diff": 0.003389932336410495
+  },
+  "oos_roll_convention": "okno 756 sesji, przeliczenie co 252 sesje, wagi stałe w bloku z dziennym rebalansowaniem, Rf z okna estymacji (estymacja) i z okresu wyniku (Sharpe), bez kosztów",
+  "oos_roll_n_estimations": 6
 }
