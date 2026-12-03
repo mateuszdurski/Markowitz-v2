@@ -406,5 +406,37 @@
     "sharpe_diff": 0.003389932336410495
   },
   "oos_roll_convention": "okno 756 sesji, przeliczenie co 252 sesje, wagi stałe w bloku z dziennym rebalansowaniem, Rf z okna estymacji (estymacja) i z okresu wyniku (Sharpe), bez kosztów",
-  "oos_roll_n_estimations": 6
+  "oos_roll_n_estimations": 6,
+  "rf_sens | zero": {
+    "rf": 0.0,
+    "ret": 0.2693206858806133,
+    "risk": 0.23319898230761257,
+    "sharpe_own_rf": 1.1548964888935604,
+    "sharpe_base_rf": 1.0103849049082319,
+    "energy_share": 0.10035028177587442
+  },
+  "rf_sens | średnia WIBOR Pre-COVID": {
+    "rf": 0.017175139664804474,
+    "ret": 0.2712961334223237,
+    "risk": 0.23496773017264963,
+    "sharpe_own_rf": 1.0815144427313323,
+    "sharpe_base_rf": 1.0111864251772062,
+    "energy_share": 0.09742810793101767
+  },
+  "rf_sens | baza (całe okno)": {
+    "rf": 0.033699954317039746,
+    "ret": 0.27350229718265556,
+    "risk": 0.23707854211688575,
+    "sharpe_own_rf": 1.011489022685938,
+    "sharpe_base_rf": 1.011489022685938,
+    "energy_share": 0.09416525288936987
+  },
+  "rf_sens | średnia WIBOR Post-COVID": {
+    "rf": 0.058808358208955226,
+    "ret": 0.2776108653546126,
+    "risk": 0.24137784644052865,
+    "sharpe_own_rf": 0.9064730271324488,
+    "sharpe_base_rf": 1.0104941884037741,
+    "energy_share": 0.08808825788918886
+  }
 }
