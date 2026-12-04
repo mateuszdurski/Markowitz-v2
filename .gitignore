@@ -1,6 +1,3 @@
-# Wykluczenie notebooka na czas pracy
-notebooks/03_Markowitz.ipynb
-
 # Python
 __pycache__/
 *.pyc
