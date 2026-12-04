@@ -1,0 +1,44 @@
+Plik,Rodzaj,Etap,Wiersze,Kolumny
+tables/compare_1n.csv (+ .html),tabela,8 porównanie z 1/N,3,4
+tables/compare_1n_energy.csv (+ .html),tabela,8 porównanie z 1/N,3,2
+tables/compare_1n_weights.csv (+ .html),tabela,8 porównanie z 1/N,3,9
+tables/cov_ledoit_wolf.csv (+ .html),tabela,1-2 dane,7,8
+tables/cov_sample.csv (+ .html),tabela,1-2 dane,7,8
+tables/energy_frontier.csv (+ .html),tabela,"7 energia (Q1, Q2)",50,4
+tables/energy_q1_gap.csv (+ .html),tabela,"7 energia (Q1, Q2)",50,5
+tables/energy_q1_summary.csv (+ .html),tabela,"7 energia (Q1, Q2)",4,4
+tables/energy_targets.csv (+ .html),tabela,"7 energia (Q1, Q2)",5,4
+tables/frontier.csv (+ .html),tabela,6 granica efektywna,100,14
+tables/mc_best.csv (+ .html),tabela,4 Monte Carlo,2,11
+tables/mc_control.csv (+ .html),tabela,4 Monte Carlo,10,12
+tables/mc_summary.csv (+ .html),tabela,4 Monte Carlo,3,9
+tables/oos_roll_energy.csv (+ .html),tabela,9b okno kroczące,6,3
+tables/oos_roll_q1_diff.csv (+ .html),tabela,9b okno kroczące,6,5
+tables/oos_roll_results.csv (+ .html),tabela,9b okno kroczące,18,8
+tables/oos_roll_turnover.csv (+ .html),tabela,9b okno kroczące,5,7
+tables/oos_roll_weights.csv (+ .html),tabela,9b okno kroczące,24,10
+tables/oos_roll_windows.csv (+ .html),tabela,9b okno kroczące,6,7
+tables/oos_static_energy.csv (+ .html),tabela,9a test statyczny,3,2
+tables/oos_static_noenergy_weights.csv (+ .html),tabela,9a test statyczny,2,6
+tables/oos_static_q1.csv (+ .html),tabela,9a test statyczny,12,8
+tables/oos_static_q1_diff.csv (+ .html),tabela,9a test statyczny,6,5
+tables/oos_static_results.csv (+ .html),tabela,9a test statyczny,12,8
+tables/oos_static_weights.csv (+ .html),tabela,9a test statyczny,3,9
+tables/opt_mvp_msr.csv (+ .html),tabela,5 MVP i MSR,4,13
+tables/opt_weights_diff_lw_vs_sample.csv (+ .html),tabela,5 MVP i MSR,2,8
+tables/params_mu_vol.csv (+ .html),tabela,1-2 dane,7,4
+tables/regimes_n.csv (+ .html),tabela,1-2 dane,3,4
+tables/rf_by_regime.csv (+ .html),tabela,1-2 dane,3,2
+tables/rf_sensitivity.csv (+ .html),tabela,10 wrażliwość na Rf,4,6
+tables/rf_sensitivity_energy.csv (+ .html),tabela,10 wrażliwość na Rf,4,3
+tables/rf_sensitivity_weights.csv (+ .html),tabela,10 wrażliwość na Rf,4,10
+efficient_frontier.png,wykres,6 granica efektywna,,
+energy_q1_risk_gap.png,wykres,"7 energia (Q1, Q2)",,
+energy_share_frontier.png,wykres,"7 energia (Q1, Q2)",,
+mc_risk_return.png,wykres,4 Monte Carlo,,
+oos_roll_q1_value.png,wykres,9b okno kroczące,,
+oos_roll_value.png,wykres,9b okno kroczące,,
+oos_static_q1_value.png,wykres,9a test statyczny,,
+oos_static_value.png,wykres,9a test statyczny,,
+rf_sensitivity_weights.png,wykres,10 wrażliwość na Rf,,
+facts.json,liczby,wszystkie,85,
