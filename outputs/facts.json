@@ -1,442 +1,287 @@
 {
-  "start": "2017-04-20",
-  "end": "2025-12-30",
-  "n_obs": 2169,
-  "n_nan_rows_dropped": 2,
-  "nan_rows_dropped_dates": [
-    "2017-05-24",
-    "2017-05-25"
-  ],
-  "zero_all_days": 0,
-  "POLONIA_n_obs": 2192,
-  "POLONIA_filled_rows": 2,
-  "rf_full": 0.02985205291970803,
-  "rf_by_regime": {
-    "Pre-COVID": 0.013751460361613352,
-    "COVID": 0.0018128205128205128,
-    "Post-COVID": 0.054427860696517415
+  "blok1": {
+    "sektor_stats": {
+      "Consumer": {
+        "Zwrot_roczny": 0.3431,
+        "Wol_roczna": 0.3618,
+        "Sharpe_raw": 0.9482
+      },
+      "Tech": {
+        "Zwrot_roczny": 0.3435,
+        "Wol_roczna": 0.4294,
+        "Sharpe_raw": 0.8
+      },
+      "Budownictwo": {
+        "Zwrot_roczny": 0.2602,
+        "Wol_roczna": 0.3505,
+        "Sharpe_raw": 0.7425
+      },
+      "Finanse": {
+        "Zwrot_roczny": 0.1609,
+        "Wol_roczna": 0.3268,
+        "Sharpe_raw": 0.4924
+      },
+      "Energia": {
+        "Zwrot_roczny": 0.1075,
+        "Wol_roczna": 0.3877,
+        "Sharpe_raw": 0.2927
+      }
+    }
   },
-  "lw_shrinkage": 0.016017873886003894,
-  "mc_n_sim": 10000,
-  "mc_seed": 42,
-  "mc_weights": "Dirichlet(1,...,1)",
-  "mc_minvol": {
-    "ret": 0.22926141701781566,
-    "vol": 0.21708836006348334,
-    "sharpe": 0.9185631327252838
+  "blok3": {
+    "jb_stat": {
+      "PGE": 5018.0,
+      "Tauron": 4865.3,
+      "PKOBP": 2842.2,
+      "CD_Projekt": 2346.5,
+      "Dino": 1575.1,
+      "Budimex": 1095.9,
+      "Orlen": 522.2
+    },
+    "normalne_spolki": []
   },
-  "mc_maxsharpe": {
-    "ret": 0.2797712494726652,
-    "vol": 0.24450760445210618,
-    "sharpe": 1.0221326126562702
+  "blok4": {
+    "korelacja_z_EPOL_pelny_okres": {
+      "Orlen": 0.46,
+      "PGE": 0.402,
+      "Tauron": 0.349,
+      "PGE_Tauron": 0.709
+    },
+    "per_rezim": {
+      "Pre-COVID": {
+        "Sesji": 1286,
+        "Sesji Dino": 708,
+        "Energia vs reszta": 0.167,
+        "Reszta vs reszta": 0.143,
+        "Wewnątrz energii": 0.296
+      },
+      "COVID": {
+        "Sesji": 462,
+        "Sesji Dino": 462,
+        "Energia vs reszta": 0.228,
+        "Reszta vs reszta": 0.159,
+        "Wewnątrz energii": 0.518
+      },
+      "Post-COVID": {
+        "Sesji": 999,
+        "Sesji Dino": 999,
+        "Energia vs reszta": 0.222,
+        "Reszta vs reszta": 0.24,
+        "Wewnątrz energii": 0.528
+      }
+    },
+    "covid_bez_marca_2020": {
+      "sesji": 440,
+      "energia_reszta": 0.171,
+      "reszta_reszta": 0.086,
+      "wewnatrz_energii": 0.479
+    }
   },
-  "opt_MVP (klasyczna)": {
-    "ret": 0.2224672658834981,
-    "vol": 0.2163002291924655,
-    "sharpe": 0.890499347517564
+  "blok5": {
+    "max_drawdown": {
+      "Orlen": -0.6919,
+      "PGE": -0.8588,
+      "Tauron": -0.8312,
+      "PKOBP": -0.5843,
+      "Dino": -0.3735,
+      "CD_Projekt": -0.8243,
+      "Budimex": -0.588
+    },
+    "nieodrobione": [
+      "PGE",
+      "CD_Projekt"
+    ],
+    "zmiennosc_rezimy_pct": {
+      "Orlen": {
+        "Pre-COVID": 30.7,
+        "COVID": 38.6,
+        "Post-COVID": 30.8
+      },
+      "PGE": {
+        "Pre-COVID": 32.4,
+        "COVID": 57.0,
+        "Post-COVID": 40.8
+      },
+      "Tauron": {
+        "Pre-COVID": 33.1,
+        "COVID": 52.9,
+        "Post-COVID": 40.8
+      },
+      "PKOBP": {
+        "Pre-COVID": 27.2,
+        "COVID": 37.2,
+        "Post-COVID": 34.3
+      },
+      "Dino": {
+        "Pre-COVID": 35.6,
+        "COVID": 39.7,
+        "Post-COVID": 33.5
+      },
+      "CD_Projekt": {
+        "Pre-COVID": 37.7,
+        "COVID": 55.0,
+        "Post-COVID": 39.9
+      },
+      "Budimex": {
+        "Pre-COVID": 31.8,
+        "COVID": 36.5,
+        "Post-COVID": 36.9
+      }
+    },
+    "var_cvar": {
+      "Orlen": {
+        "N": 2747,
+        "VaR 95% hist.": -0.0335,
+        "VaR 95% normalny": -0.0336,
+        "CVaR 95% hist.": -0.0453,
+        "CVaR/VaR": 1.3508,
+        "Najgorszy dzień": -0.0963
+      },
+      "PGE": {
+        "N": 2747,
+        "VaR 95% hist.": -0.0404,
+        "VaR 95% normalny": -0.0433,
+        "CVaR 95% hist.": -0.0552,
+        "CVaR/VaR": 1.3668,
+        "Najgorszy dzień": -0.1912
+      },
+      "Tauron": {
+        "N": 2747,
+        "VaR 95% hist.": -0.0386,
+        "VaR 95% normalny": -0.0423,
+        "CVaR 95% hist.": -0.0519,
+        "CVaR/VaR": 1.3437,
+        "Najgorszy dzień": -0.1365
+      },
+      "PKOBP": {
+        "N": 2747,
+        "VaR 95% hist.": -0.0298,
+        "VaR 95% normalny": -0.0332,
+        "CVaR 95% hist.": -0.0443,
+        "CVaR/VaR": 1.4863,
+        "Najgorszy dzień": -0.1682
+      },
+      "Dino": {
+        "N": 2169,
+        "VaR 95% hist.": -0.0337,
+        "VaR 95% normalny": -0.0361,
+        "CVaR 95% hist.": -0.0502,
+        "CVaR/VaR": 1.4911,
+        "Najgorszy dzień": -0.1379
+      },
+      "CD_Projekt": {
+        "N": 2747,
+        "VaR 95% hist.": -0.0405,
+        "VaR 95% normalny": -0.0431,
+        "CVaR 95% hist.": -0.0609,
+        "CVaR/VaR": 1.5031,
+        "Najgorszy dzień": -0.1638
+      },
+      "Budimex": {
+        "N": 2747,
+        "VaR 95% hist.": -0.0335,
+        "VaR 95% normalny": -0.0353,
+        "CVaR 95% hist.": -0.0472,
+        "CVaR/VaR": 1.4057,
+        "Najgorszy dzień": -0.099
+      }
+    }
   },
-  "opt_MSR (klasyczna)": {
-    "ret": 0.27791528023895923,
-    "vol": 0.23863150919192913,
-    "sharpe": 1.039524194266132
+  "blok6": {
+    "wklad_ryzyka_1N": {
+      "A_7_spolek_od_IPO_Dino": {
+        "obs": 2169,
+        "zmiennosc_portfela": 0.2309,
+        "waga_energii": 0.4286,
+        "wklad_energii_w_wariancje": 0.5183,
+        "stosunek": 1.209
+      },
+      "B_6_spolek_pelny_okres": {
+        "obs": 2747,
+        "zmiennosc_portfela": 0.2344,
+        "waga_energii": 0.5,
+        "wklad_energii_w_wariancje": 0.5786,
+        "stosunek": 1.157
+      }
+    },
+    "skumulowane": {
+      "Energia (1/3 każda)": {
+        "Wartość końcowa": 191.0968,
+        "CAGR": 0.0612,
+        "Ryzyko": 0.3113,
+        "Max DD": -0.7333
+      },
+      "Reszta (1/3 każda)": {
+        "Wartość końcowa": 1144.0991,
+        "CAGR": 0.2505,
+        "Ryzyko": 0.2497,
+        "Max DD": -0.3959
+      },
+      "Portfel 1/N (6 spółek)": {
+        "Wartość końcowa": 534.0566,
+        "CAGR": 0.1661,
+        "Ryzyko": 0.2344,
+        "Max DD": -0.4294
+      },
+      "EPOL (PLN)": {
+        "Wartość końcowa": 200.1839,
+        "CAGR": 0.0657,
+        "Ryzyko": 0.2652,
+        "Max DD": -0.4993
+      }
+    }
   },
-  "opt_MVP (Ledoit-Wolf)": {
-    "ret": 0.22240778596375738,
-    "vol": 0.2155332651714584,
-    "sharpe": 0.8933921772626131
-  },
-  "opt_MSR (Ledoit-Wolf)": {
-    "ret": 0.2774887166966035,
-    "vol": 0.23773886130476032,
-    "sharpe": 1.041633086058434
-  },
-  "frontier_n_points": 50,
-  "frontier_klasyczna": {
-    "ret_min": 0.2224672658834981,
-    "ret_max": 0.34309409843989186,
-    "risk_min": 0.2163002291924655,
-    "risk_max": 0.3618487698610448
-  },
-  "frontier_Ledoit-Wolf": {
-    "ret_min": 0.22240778596375738,
-    "ret_max": 0.34309409843989186,
-    "risk_min": 0.2155332651714584,
-    "risk_max": 0.3622556498738636
-  },
-  "q2_targets": [
-    0.23,
-    0.25,
-    0.28,
-    0.31
-  ],
-  "q2_energy_share": [
-    0.25714071150990436,
-    0.1746589254034516,
-    0.09205390882084497,
-    0.01894854458299237
-  ],
-  "q2_energy_share_1N": 0.42857142857142855,
-  "q2_max_diff_lw_pp": 0.05654485617481442,
-  "q1_mvp_risk_gap_pp": 1.5031214060116231,
-  "q1_msr_sharpe_gap": 0.014035807044089355,
-  "q1_max_risk_gap_pp": 0.8749131652597747,
-  "q1_max_gap_at_return": 0.25258009441959633,
-  "q1_common_return_range": [
-    0.25258009441959633,
-    0.34309409843989186
-  ],
-  "compare_1n_rebalancing": "stałe wagi, rebalansowanie dzienne (konwencja modelu Markowitza), in-sample, bez kosztów",
-  "compare_1/N (równe wagi)": {
-    "ret": 0.19590776730603476,
-    "risk": 0.23094920930970447,
-    "sharpe": 0.71901399828412,
-    "energy_share": 0.42857142857142855
-  },
-  "compare_MVP (klasyczna)": {
-    "ret": 0.2224672658834981,
-    "risk": 0.2163002291924655,
-    "sharpe": 0.890499347517564,
-    "energy_share": 0.28820672902089095
-  },
-  "compare_MSR (klasyczna)": {
-    "ret": 0.27791528023895923,
-    "risk": 0.23863150919192913,
-    "sharpe": 1.039524194266132,
-    "energy_share": 0.09508126852511856
-  },
-  "oos_static | Pre-COVID (estymacja, in-sample) | 1/N (równe wagi)": {
-    "n": 708,
-    "ret": 0.046712734664471726,
-    "cagr": 0.02995211706570311,
-    "risk": 0.1853786201888975,
-    "sharpe": 0.17780515503498423,
-    "rf": 0.013751460361613352
-  },
-  "oos_static | Pre-COVID (estymacja, in-sample) | MVP (Pre-COVID)": {
-    "n": 708,
-    "ret": 0.05722086305679459,
-    "cagr": 0.04218769843570591,
-    "risk": 0.17825030413390214,
-    "sharpe": 0.24386720071190957,
-    "rf": 0.013751460361613352
-  },
-  "oos_static | Pre-COVID (estymacja, in-sample) | MSR (Pre-COVID)": {
-    "n": 708,
-    "ret": 0.5438448959043646,
-    "cagr": 0.6524898844132343,
-    "risk": 0.2871157995792958,
-    "sharpe": 1.8462705163543247,
-    "rf": 0.013751460361613352
-  },
-  "oos_static | Pre-COVID (estymacja, in-sample) | EPOL (odniesienie)": {
-    "n": 708,
-    "ret": -0.06313873735406961,
-    "cagr": -0.07958037834089104,
-    "risk": 0.19886792142521664,
-    "sharpe": -0.38663952016312075,
-    "rf": 0.013751460361613352
-  },
-  "oos_static | test: COVID | 1/N (równe wagi)": {
-    "n": 462,
-    "ret": 0.35879902147745746,
-    "cagr": 0.37332173703103577,
-    "risk": 0.28750146724501824,
-    "sharpe": 1.2416847969001894,
-    "rf": 0.0018128205128205128
-  },
-  "oos_static | test: COVID | MVP (Pre-COVID)": {
-    "n": 462,
-    "ret": 0.3534436979803402,
-    "cagr": 0.37232489561362936,
-    "risk": 0.27052210808006394,
-    "sharpe": 1.2998230716265553,
-    "rf": 0.0018128205128205128
-  },
-  "oos_static | test: COVID | MSR (Pre-COVID)": {
-    "n": 462,
-    "ret": 0.3189332983250031,
-    "cagr": 0.28523105776889635,
-    "risk": 0.36851678713780434,
-    "sharpe": 0.8605319727092855,
-    "rf": 0.0018128205128205128
-  },
-  "oos_static | test: COVID | EPOL (odniesienie)": {
-    "n": 462,
-    "ret": 0.19997784092114057,
-    "cagr": 0.16004195546719924,
-    "risk": 0.32056243204404994,
-    "sharpe": 0.6181791769694626,
-    "rf": 0.0018128205128205128
-  },
-  "oos_static | test: Post-COVID | 1/N (równe wagi)": {
-    "n": 999,
-    "ret": 0.22631249571747564,
-    "cagr": 0.2210114975786952,
-    "risk": 0.23070814086479352,
-    "sharpe": 0.7450306451114406,
-    "rf": 0.054427860696517415
-  },
-  "oos_static | test: Post-COVID | MVP (Pre-COVID)": {
-    "n": 999,
-    "ret": 0.23159201891750442,
-    "cagr": 0.22734821617572187,
-    "risk": 0.23093837838565426,
-    "sharpe": 0.7671490527448526,
-    "rf": 0.054427860696517415
-  },
-  "oos_static | test: Post-COVID | MSR (Pre-COVID)": {
-    "n": 999,
-    "ret": 0.11470879842662504,
-    "cagr": 0.07485524790889797,
-    "risk": 0.2916768976996899,
-    "sharpe": 0.20667025124551616,
-    "rf": 0.054427860696517415
-  },
-  "oos_static | test: Post-COVID | EPOL (odniesienie)": {
-    "n": 999,
-    "ret": 0.1814889784414791,
-    "cagr": 0.1491819353500472,
-    "risk": 0.29178482628737273,
-    "sharpe": 0.4354617043033686,
-    "rf": 0.054427860696517415
-  },
-  "oos_static_convention": "stałe wagi z okna Pre-COVID, rebalansowanie dzienne, bez kosztów; Sharpe z Rf okna; EPOL w PLN jako odniesienie",
-  "oos_static_q1_diff | Pre-COVID (estymacja, in-sample) | MVP": {
-    "risk_diff_pp": 1.4966747091505668,
-    "cagr_diff_pp": 13.490024949423951,
-    "sharpe_diff": 0.6256173825100886
-  },
-  "oos_static_q1_diff | Pre-COVID (estymacja, in-sample) | MSR": {
-    "risk_diff_pp": 7.448092143036433e-09,
-    "cagr_diff_pp": 1.9576407161991938e-08,
-    "sharpe_diff": 1.1102230246251565e-15
-  },
-  "oos_static_q1_diff | test: COVID | MVP": {
-    "risk_diff_pp": -0.8218125454647562,
-    "cagr_diff_pp": -5.689336284812163,
-    "sharpe_diff": -0.12894133625314486
-  },
-  "oos_static_q1_diff | test: COVID | MSR": {
-    "risk_diff_pp": 1.0940911510104456e-07,
-    "cagr_diff_pp": -5.75788838830249e-07,
-    "sharpe_diff": -1.360866030974961e-08
-  },
-  "oos_static_q1_diff | test: Post-COVID | MVP": {
-    "risk_diff_pp": 2.0719387615728975,
-    "cagr_diff_pp": 1.4279562241654498,
-    "sharpe_diff": 0.0028337475826809566
-  },
-  "oos_static_q1_diff | test: Post-COVID | MSR": {
-    "risk_diff_pp": 2.9338326212879906e-08,
-    "cagr_diff_pp": 3.110411928020085e-08,
-    "sharpe_diff": 1.0722825682929482e-09
-  },
-  "oos_roll | Cały test | 1/N (równe wagi)": {
-    "n": 1413,
-    "ret": 0.2657000788522162,
-    "cagr": 0.2689328213392954,
-    "risk": 0.23453994261702793,
-    "sharpe": 0.9674594069742156,
-    "rf": 0.03879220505617978
-  },
-  "oos_roll | Cały test | MVP (kroczące)": {
-    "n": 1413,
-    "ret": 0.29195319901640976,
-    "cagr": 0.3068803398986448,
-    "risk": 0.22002722014698978,
-    "sharpe": 1.1505894306672833,
-    "rf": 0.03879220505617978
-  },
-  "oos_roll | Cały test | MSR (kroczące)": {
-    "n": 1413,
-    "ret": 0.18418648242781052,
-    "cagr": 0.15781551149722595,
-    "risk": 0.2745211393359046,
-    "sharpe": 0.5296287117391204,
-    "rf": 0.03879220505617978
-  },
-  "oos_roll | Cały test | MVP bez energii (kroczące)": {
-    "n": 1413,
-    "ret": 0.26949535042718054,
-    "cagr": 0.2734126418410985,
-    "risk": 0.23533948552746203,
-    "sharpe": 0.9802993528855987,
-    "rf": 0.03879220505617978
-  },
-  "oos_roll | Cały test | MSR bez energii (kroczące)": {
-    "n": 1413,
-    "ret": 0.20719567491333743,
-    "cagr": 0.1815144732641938,
-    "risk": 0.2843023106708733,
-    "sharpe": 0.5923394342443892,
-    "rf": 0.03879220505617978
-  },
-  "oos_roll | Cały test | EPOL (odniesienie)": {
-    "n": 1413,
-    "ret": 0.20272460288635827,
-    "cagr": 0.1784791678980242,
-    "risk": 0.2777650421363965,
-    "sharpe": 0.5901836911128633,
-    "rf": 0.03879220505617978
-  },
-  "oos_roll | COVID (część testu) | 1/N (równe wagi)": {
-    "n": 414,
-    "ret": 0.36074402945995976,
-    "cagr": 0.3924576911829003,
-    "risk": 0.24371967173466827,
-    "sharpe": 1.4750298474752674,
-    "rf": 0.001250239234449761
-  },
-  "oos_roll | COVID (część testu) | MVP (kroczące)": {
-    "n": 414,
-    "ret": 0.3814131176279647,
-    "cagr": 0.4305090915403085,
-    "risk": 0.2157325404485284,
-    "sharpe": 1.7621953443051301,
-    "rf": 0.001250239234449761
-  },
-  "oos_roll | COVID (część testu) | MSR (kroczące)": {
-    "n": 414,
-    "ret": 0.0868933918982142,
-    "cagr": 0.041572191676493286,
-    "risk": 0.3040724862428968,
-    "sharpe": 0.28165373895536094,
-    "rf": 0.001250239234449761
-  },
-  "oos_roll | COVID (część testu) | MVP bez energii (kroczące)": {
-    "n": 414,
-    "ret": 0.34781603599395355,
-    "cagr": 0.3839808948663732,
-    "risk": 0.21334456045738293,
-    "sharpe": 1.6244416825838535,
-    "rf": 0.001250239234449761
-  },
-  "oos_roll | COVID (część testu) | MSR bez energii (kroczące)": {
-    "n": 414,
-    "ret": 0.10566613076178934,
-    "cagr": 0.06027527101837182,
-    "risk": 0.30723384767865536,
-    "sharpe": 0.33985803425067646,
-    "rf": 0.001250239234449761
-  },
-  "oos_roll | COVID (część testu) | EPOL (odniesienie)": {
-    "n": 414,
-    "ret": 0.253967087959871,
-    "cagr": 0.25228737529796486,
-    "risk": 0.2408943059644415,
-    "sharpe": 1.0490777177718964,
-    "rf": 0.001250239234449761
-  },
-  "oos_roll | Post-COVID (część testu) | 1/N (równe wagi)": {
-    "n": 999,
-    "ret": 0.22631249571747564,
-    "cagr": 0.2210114975786952,
-    "risk": 0.23070814086479352,
-    "sharpe": 0.7450306451114406,
-    "rf": 0.054427860696517415
-  },
-  "oos_roll | Post-COVID (część testu) | MVP (kroczące)": {
-    "n": 999,
-    "ret": 0.254879719231441,
-    "cagr": 0.2588328591646347,
-    "risk": 0.2218474924849611,
-    "sharpe": 0.9035570169832415,
-    "rf": 0.054427860696517415
-  },
-  "oos_roll | Post-COVID (część testu) | MSR (kroczące)": {
-    "n": 999,
-    "ret": 0.22450614156620174,
-    "cagr": 0.20971119748971678,
-    "risk": 0.2614184619024684,
-    "sharpe": 0.6505978178891518,
-    "rf": 0.054427860696517415
-  },
-  "oos_roll | Post-COVID (część testu) | MVP bez energii (kroczące)": {
-    "n": 999,
-    "ret": 0.23703812938149083,
-    "cagr": 0.2302221526193695,
-    "risk": 0.24394642353290358,
-    "sharpe": 0.7485671076474826,
-    "rf": 0.054427860696517415
-  },
-  "oos_roll | Post-COVID (część testu) | MSR bez energii (kroczące)": {
-    "n": 999,
-    "ret": 0.24927098149866367,
-    "cagr": 0.23573396342747355,
-    "risk": 0.2743561360587882,
-    "sharpe": 0.7101832078594219,
-    "rf": 0.054427860696517415
-  },
-  "oos_roll | Post-COVID (część testu) | EPOL (odniesienie)": {
-    "n": 999,
-    "ret": 0.1814889784414791,
-    "cagr": 0.1491819353500472,
-    "risk": 0.29178482628737273,
-    "sharpe": 0.4354617043033686,
-    "rf": 0.054427860696517415
-  },
-  "oos_roll_q1_diff | Cały test | MVP": {
-    "risk_diff_pp": 1.5312265380472256,
-    "cagr_diff_pp": -3.3467698057546347,
-    "sharpe_diff": -0.1702900777816846
-  },
-  "oos_roll_q1_diff | Cały test | MSR": {
-    "risk_diff_pp": 0.9781171334968697,
-    "cagr_diff_pp": 2.369896176696784,
-    "sharpe_diff": 0.06271072250526877
-  },
-  "oos_roll_q1_diff | COVID (część testu) | MVP": {
-    "risk_diff_pp": -0.23879799911454835,
-    "cagr_diff_pp": -4.652819667393526,
-    "sharpe_diff": -0.13775366172127668
-  },
-  "oos_roll_q1_diff | COVID (część testu) | MSR": {
-    "risk_diff_pp": 0.31613614357585695,
-    "cagr_diff_pp": 1.8703079341878537,
-    "sharpe_diff": 0.05820429529531551
-  },
-  "oos_roll_q1_diff | Post-COVID (część testu) | MVP": {
-    "risk_diff_pp": 2.209893104794247,
-    "cagr_diff_pp": -2.8610706545265208,
-    "sharpe_diff": -0.15498990933575896
-  },
-  "oos_roll_q1_diff | Post-COVID (część testu) | MSR": {
-    "risk_diff_pp": 1.29376741563198,
-    "cagr_diff_pp": 2.6022765937756764,
-    "sharpe_diff": 0.059585389970270075
-  },
-  "oos_roll_convention": "okno 756 sesji, przeliczenie co 252 sesje, wagi stałe w bloku z dziennym rebalansowaniem, Rf z okna estymacji (estymacja) i z okresu wyniku (Sharpe), bez kosztów",
-  "oos_roll_n_estimations": 6,
-  "rf_sens | zero": {
-    "rf": 0.0,
-    "ret": 0.274287414796593,
-    "risk": 0.23532893663819254,
-    "sharpe_own_rf": 1.165549034109211,
-    "sharpe_base_rf": 1.0386965809168345,
-    "energy_share": 0.10035022310357683
-  },
-  "rf_sens | średnia POLONIA Pre-COVID": {
-    "rf": 0.013751460361613352,
-    "ret": 0.27584361478891123,
-    "risk": 0.23669933498707874,
-    "sharpe_own_rf": 1.1072787950232532,
-    "sharpe_base_rf": 1.0392575115710896,
-    "energy_share": 0.09809017605701426
-  },
-  "rf_sens | baza (całe okno)": {
-    "rf": 0.02985205291970803,
-    "ret": 0.27791528023895923,
-    "risk": 0.23863150919192913,
-    "sharpe_own_rf": 1.039524194266132,
-    "sharpe_base_rf": 1.039524194266132,
-    "energy_share": 0.09508126852511856
-  },
-  "rf_sens | średnia POLONIA Post-COVID": {
-    "rf": 0.054427860696517415,
-    "ret": 0.28174247902640925,
-    "risk": 0.24251553866996384,
-    "sharpe_own_rf": 0.9373198087700321,
-    "sharpe_base_rf": 1.0386568526212892,
-    "energy_share": 0.089523150502385
+  "blok7": {
+    "beta": {
+      "Orlen": {
+        "Beta (całość)": 0.574,
+        "R²": 0.212,
+        "Beta Pre-COVID": 0.555,
+        "Beta COVID": 0.673,
+        "Beta Post-COVID": 0.531
+      },
+      "PGE": {
+        "Beta (całość)": 0.635,
+        "R²": 0.162,
+        "Beta Pre-COVID": 0.51,
+        "Beta COVID": 0.922,
+        "Beta Post-COVID": 0.562
+      },
+      "Tauron": {
+        "Beta (całość)": 0.543,
+        "R²": 0.122,
+        "Beta Pre-COVID": 0.51,
+        "Beta COVID": 0.713,
+        "Beta Post-COVID": 0.469
+      },
+      "PKOBP": {
+        "Beta (całość)": 0.698,
+        "R²": 0.321,
+        "Beta Pre-COVID": 0.622,
+        "Beta COVID": 0.752,
+        "Beta Post-COVID": 0.723
+      },
+      "Dino": {
+        "Beta (całość)": 0.391,
+        "R²": 0.086,
+        "Beta Pre-COVID": 0.392,
+        "Beta COVID": 0.454,
+        "Beta Post-COVID": 0.358
+      },
+      "CD_Projekt": {
+        "Beta (całość)": 0.456,
+        "R²": 0.079,
+        "Beta Pre-COVID": 0.423,
+        "Beta COVID": 0.613,
+        "Beta Post-COVID": 0.396
+      },
+      "Budimex": {
+        "Beta (całość)": 0.291,
+        "R²": 0.049,
+        "Beta Pre-COVID": 0.296,
+        "Beta COVID": 0.271,
+        "Beta Post-COVID": 0.298
+      }
+    }
   }
 }
