@@ -1,0 +1,28 @@
+Plik,Rodzaj,Etap,Wiersze,Kolumny
+tables/bl_config_log.csv (+ .html),tabela,16 rejestr konfiguracji,15,3
+tables/bl_energy.csv (+ .html),tabela,8 wagi docelowe,7,6
+tables/bl_full_energy.csv (+ .html),tabela,10 całe okno (in-sample),5,2
+tables/bl_full_stats.csv (+ .html),tabela,10 całe okno (in-sample),5,4
+tables/bl_full_weights.csv (+ .html),tabela,10 całe okno (in-sample),5,9
+tables/bl_oos_roll_diff.csv (+ .html),tabela,12 test kroczący,18,6
+tables/bl_oos_roll_results.csv (+ .html),tabela,12 test kroczący,18,8
+tables/bl_oos_static_diff.csv (+ .html),tabela,11 test statyczny,12,6
+tables/bl_oos_static_results.csv (+ .html),tabela,11 test statyczny,18,8
+tables/bl_params.csv (+ .html),tabela,4-5 okna i parametry,7,9
+tables/bl_returns.csv (+ .html),tabela,"6-7 prior, poglądy i posterior",28,9
+tables/bl_sens_energy.csv (+ .html),tabela,13 wrażliwość,10,9
+tables/bl_sens_oos.csv (+ .html),tabela,13 wrażliwość,50,8
+tables/bl_sens_stability.csv (+ .html),tabela,13 wrażliwość,10,8
+tables/bl_sens_weights.csv (+ .html),tabela,13 wrażliwość,70,11
+tables/bl_stability.csv (+ .html),tabela,9 stabilność wag,5,7
+tables/bl_unconstrained_clipping.csv (+ .html),tabela,15 struktura wag BL,14,7
+tables/bl_unconstrained_weights.csv (+ .html),tabela,15 struktura wag BL,14,10
+tables/bl_views.csv (+ .html),tabela,"6-7 prior, poglądy i posterior",14,6
+tables/bl_weights.csv (+ .html),tabela,8 wagi docelowe,35,10
+tables/bl_windows.csv (+ .html),tabela,4-5 okna i parametry,7,7
+bl_fig_paths.png,wykres,14 wykresy,,
+bl_fig_sens_range.png,wykres,14 wykresy,,
+bl_fig_sharpe_table.png,wykres,14 wykresy,,
+bl_fig_stability.png,wykres,14 wykresy,,
+bl_fig_weights.png,wykres,14 wykresy,,
+facts_bl.json,liczby,wszystkie,129,

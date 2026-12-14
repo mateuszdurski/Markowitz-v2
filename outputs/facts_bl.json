@@ -1,0 +1,738 @@
+{
+  "bl_params | Pre-COVID": {
+    "T": 708,
+    "rf": 0.013751460361613352,
+    "delta_data": 0.9591467021445762,
+    "delta": 0.9591467021445762,
+    "delta_fallback": false,
+    "tau": 0.0014124293785310734
+  },
+  "bl_params | Blok 1": {
+    "T": 756,
+    "rf": 0.013275520833333332,
+    "delta_data": 1.0400302408589954,
+    "delta": 1.0400302408589954,
+    "delta_fallback": false,
+    "tau": 0.0013227513227513227
+  },
+  "bl_params | Blok 2": {
+    "T": 756,
+    "rf": 0.008668929503916449,
+    "delta_data": 2.7071550489699057,
+    "delta": 2.7071550489699057,
+    "delta_fallback": false,
+    "tau": 0.0013227513227513227
+  },
+  "bl_params | Blok 3": {
+    "T": 756,
+    "rf": 0.00833921568627451,
+    "delta_data": 1.8536234969915473,
+    "delta": 1.8536234969915473,
+    "delta_fallback": false,
+    "tau": 0.0013227513227513227
+  },
+  "bl_params | Blok 4": {
+    "T": 756,
+    "rf": 0.025243905635648756,
+    "delta_data": 3.0686260734334883,
+    "delta": 3.0686260734334883,
+    "delta_fallback": false,
+    "tau": 0.0013227513227513227
+  },
+  "bl_params | Blok 5": {
+    "T": 756,
+    "rf": 0.04470749014454665,
+    "delta_data": 2.359727867339861,
+    "delta": 2.359727867339861,
+    "delta_fallback": false,
+    "tau": 0.0013227513227513227
+  },
+  "bl_params | Blok 6": {
+    "T": 756,
+    "rf": 0.05904783180026281,
+    "delta_data": 4.839001133174044,
+    "delta": 4.839001133174044,
+    "delta_fallback": false,
+    "tau": 0.0013227513227513227
+  },
+  "bl_convention": "prior 1/N: pi = delta*Sigma*w_eq (nadwyżka ponad Rf); delta = (zwrot 1/N - Rf)/wariancja 1/N z okna estymacji (awaryjnie 2,5); tau = 1/T; pogląd względny energia vs reszta; Omega = c*P*tau*Sigma*P', c = 1; BL1: Q = 0, BL2: Q = historyczna różnica średnich z okna",
+  "bl_stability | 1/N": 0.0,
+  "bl_stability | MVP": 0.08637237869912065,
+  "bl_stability | MSR": 0.3046854749274709,
+  "bl_stability | BL1 (Q = 0)": 0.024941084257130153,
+  "bl_stability | BL2 (Q = różnica historyczna)": 0.24066191691861422,
+  "bl_oos_static | Pre-COVID (estymacja, in-sample) | 1/N": {
+    "n": 708,
+    "ret": 0.04671274934480025,
+    "cagr": 0.029952138090353575,
+    "risk": 0.18537858996606596,
+    "sharpe": 0.1778052632141638,
+    "rf": 0.013751460361613352
+  },
+  "bl_oos_static | Pre-COVID (estymacja, in-sample) | MVP": {
+    "n": 708,
+    "ret": 0.05722083834453832,
+    "cagr": 0.042187678717976906,
+    "risk": 0.17825027224885734,
+    "sharpe": 0.2438671056964045,
+    "rf": 0.013751460361613352
+  },
+  "bl_oos_static | Pre-COVID (estymacja, in-sample) | MSR": {
+    "n": 708,
+    "ret": 0.543844893619857,
+    "cagr": 0.6524898757171591,
+    "risk": 0.2871158100018869,
+    "sharpe": 1.846270441376112,
+    "rf": 0.013751460361613352
+  },
+  "bl_oos_static | Pre-COVID (estymacja, in-sample) | BL1 (Q = 0)": {
+    "n": 708,
+    "ret": 0.06901215800355773,
+    "cagr": 0.05336572397868222,
+    "risk": 0.18441364885165967,
+    "sharpe": 0.29965622385355806,
+    "rf": 0.013751460361613352
+  },
+  "bl_oos_static | Pre-COVID (estymacja, in-sample) | BL2 (Q = różnica historyczna)": {
+    "n": 708,
+    "ret": 0.36043653065219505,
+    "cagr": 0.3956691335980236,
+    "risk": 0.23198973168921544,
+    "sharpe": 1.4943983415396058,
+    "rf": 0.013751460361613352
+  },
+  "bl_oos_static | Pre-COVID (estymacja, in-sample) | EPOL": {
+    "n": 708,
+    "ret": -0.06313875558914135,
+    "cagr": -0.07958041034759034,
+    "risk": 0.1988680020624725,
+    "sharpe": -0.3866394550823736,
+    "rf": 0.013751460361613352
+  },
+  "bl_oos_static | test: COVID | 1/N": {
+    "n": 462,
+    "ret": 0.35879903578836336,
+    "cagr": 0.37332174527669615,
+    "risk": 0.2875014962116591,
+    "sharpe": 1.2416847215735147,
+    "rf": 0.0018128205128205128
+  },
+  "bl_oos_static | test: COVID | MVP": {
+    "n": 462,
+    "ret": 0.3534436372189247,
+    "cagr": 0.37232480019781855,
+    "risk": 0.2705221406826866,
+    "sharpe": 1.299822690367349,
+    "rf": 0.0018128205128205128
+  },
+  "bl_oos_static | test: COVID | MSR": {
+    "n": 462,
+    "ret": 0.31893331211957937,
+    "cagr": 0.2852310581219244,
+    "risk": 0.36851682129106195,
+    "sharpe": 0.8605319303899313,
+    "rf": 0.0018128205128205128
+  },
+  "bl_oos_static | test: COVID | BL1 (Q = 0)": {
+    "n": 462,
+    "ret": 0.3514417938057402,
+    "cagr": 0.3658055908004698,
+    "risk": 0.28081583308181296,
+    "sharpe": 1.2450472234984653,
+    "rf": 0.0018128205128205128
+  },
+  "bl_oos_static | test: COVID | BL2 (Q = różnica historyczna)": {
+    "n": 462,
+    "ret": 0.31219876391011453,
+    "cagr": 0.30958431849128654,
+    "risk": 0.2911491313637007,
+    "sharpe": 1.066072022758546,
+    "rf": 0.0018128205128205128
+  },
+  "bl_oos_static | test: COVID | EPOL": {
+    "n": 462,
+    "ret": 0.19997781871257458,
+    "cagr": 0.1600419554671988,
+    "risk": 0.3205623655266167,
+    "sharpe": 0.6181792359630569,
+    "rf": 0.0018128205128205128
+  },
+  "bl_oos_static | test: Post-COVID | 1/N": {
+    "n": 999,
+    "ret": 0.22631248830990824,
+    "cagr": 0.22101149054600144,
+    "risk": 0.23070813365138496,
+    "sharpe": 0.7450306362978937,
+    "rf": 0.054427860696517415
+  },
+  "bl_oos_static | test: Post-COVID | MVP": {
+    "n": 999,
+    "ret": 0.23159196750935127,
+    "cagr": 0.2273481514446889,
+    "risk": 0.23093838464264643,
+    "sharpe": 0.7671488093543964,
+    "rf": 0.054427860696517415
+  },
+  "bl_oos_static | test: Post-COVID | MSR": {
+    "n": 999,
+    "ret": 0.11470878933003195,
+    "cagr": 0.07485524162603663,
+    "risk": 0.2916768858671519,
+    "sharpe": 0.20667022844233973,
+    "rf": 0.054427860696517415
+  },
+  "bl_oos_static | test: Post-COVID | BL1 (Q = 0)": {
+    "n": 999,
+    "ret": 0.22633036181990787,
+    "cagr": 0.2217253249207516,
+    "risk": 0.22819075668084438,
+    "sharpe": 0.7533280647463707,
+    "rf": 0.054427860696517415
+  },
+  "bl_oos_static | test: Post-COVID | BL2 (Q = różnica historyczna)": {
+    "n": 999,
+    "ret": 0.2024027178533107,
+    "cagr": 0.18679088359368468,
+    "risk": 0.24953776926941404,
+    "sharpe": 0.5929958322142084,
+    "rf": 0.054427860696517415
+  },
+  "bl_oos_static | test: Post-COVID | EPOL": {
+    "n": 999,
+    "ret": 0.18148899854960523,
+    "cagr": 0.14918193535004742,
+    "risk": 0.29178489603396046,
+    "sharpe": 0.43546166912731266,
+    "rf": 0.054427860696517415
+  },
+  "bl_oos_static_convention": "stałe wagi z okna Pre-COVID, rebalansowanie dzienne, bez kosztów; Sharpe z Rf okresu wyniku; EPOL w PLN jako odniesienie",
+  "bl_oos_roll | Cały test | 1/N": {
+    "n": 1413,
+    "ret": 0.26570007858147565,
+    "cagr": 0.2689328207632147,
+    "risk": 0.23453994373857268,
+    "sharpe": 0.9674594011935818,
+    "rf": 0.03879220505617978
+  },
+  "bl_oos_roll | Cały test | MVP": {
+    "n": 1413,
+    "ret": 0.29195323240124443,
+    "cagr": 0.30688038208210977,
+    "risk": 0.22002722562304206,
+    "sharpe": 1.150589553761808,
+    "rf": 0.03879220505617978
+  },
+  "bl_oos_roll | Cały test | MSR": {
+    "n": 1413,
+    "ret": 0.18418652090176058,
+    "cagr": 0.1578155574296003,
+    "risk": 0.2745211346934268,
+    "sharpe": 0.5296288608450886,
+    "rf": 0.03879220505617978
+  },
+  "bl_oos_roll | Cały test | BL1 (Q = 0)": {
+    "n": 1413,
+    "ret": 0.2663142608216263,
+    "cagr": 0.2717699759169572,
+    "risk": 0.22736426295804862,
+    "sharpe": 1.0006940088356233,
+    "rf": 0.03879220505617978
+  },
+  "bl_oos_roll | Cały test | BL2 (Q = różnica historyczna)": {
+    "n": 1413,
+    "ret": 0.19723651326143654,
+    "cagr": 0.18459922857341815,
+    "risk": 0.23598379593422195,
+    "sharpe": 0.671420287897316,
+    "rf": 0.03879220505617978
+  },
+  "bl_oos_roll | Cały test | EPOL": {
+    "n": 1413,
+    "ret": 0.20272459695076223,
+    "cagr": 0.17847915099054434,
+    "risk": 0.2777650735854953,
+    "sharpe": 0.5901836029220013,
+    "rf": 0.03879220505617978
+  },
+  "bl_oos_roll | COVID (część testu) | 1/N": {
+    "n": 414,
+    "ret": 0.3607440464106925,
+    "cagr": 0.3924577083783456,
+    "risk": 0.2437196918872483,
+    "sharpe": 1.475029795058804,
+    "rf": 0.001250239234449761
+  },
+  "bl_oos_roll | COVID (część testu) | MVP": {
+    "n": 414,
+    "ret": 0.3814130983375772,
+    "cagr": 0.4305090544905039,
+    "risk": 0.21573257293072076,
+    "sharpe": 1.7621949895587206,
+    "rf": 0.001250239234449761
+  },
+  "bl_oos_roll | COVID (część testu) | MSR": {
+    "n": 414,
+    "ret": 0.08689343619830228,
+    "cagr": 0.04157223485805983,
+    "risk": 0.3040724945221793,
+    "sharpe": 0.28165387697572764,
+    "rf": 0.001250239234449761
+  },
+  "bl_oos_roll | COVID (część testu) | BL1 (Q = 0)": {
+    "n": 414,
+    "ret": 0.35256617147663566,
+    "cagr": 0.3849683900239609,
+    "risk": 0.23177485278620444,
+    "sharpe": 1.5157638027549496,
+    "rf": 0.001250239234449761
+  },
+  "bl_oos_roll | COVID (część testu) | BL2 (Q = różnica historyczna)": {
+    "n": 414,
+    "ret": 0.216865572963255,
+    "cagr": 0.20570706928215388,
+    "risk": 0.24465567966805693,
+    "sharpe": 0.8813011576978187,
+    "rf": 0.001250239234449761
+  },
+  "bl_oos_roll | COVID (część testu) | EPOL": {
+    "n": 414,
+    "ret": 0.25396701917964104,
+    "cagr": 0.2522873139778794,
+    "risk": 0.24089422587200615,
+    "sharpe": 1.0490777810484622,
+    "rf": 0.001250239234449761
+  },
+  "bl_oos_roll | Post-COVID (część testu) | 1/N": {
+    "n": 999,
+    "ret": 0.22631248830990824,
+    "cagr": 0.22101149054600144,
+    "risk": 0.23070813365138496,
+    "sharpe": 0.7450306362978937,
+    "rf": 0.054427860696517415
+  },
+  "bl_oos_roll | Post-COVID (część testu) | MVP": {
+    "n": 999,
+    "ret": 0.254879774445647,
+    "cagr": 0.2588329301472896,
+    "risk": 0.22184748714701136,
+    "sharpe": 0.9035572876076636,
+    "rf": 0.054427860696517415
+  },
+  "bl_oos_roll | Post-COVID (część testu) | MSR": {
+    "n": 999,
+    "ret": 0.2245061776257162,
+    "cagr": 0.2097112445852729,
+    "risk": 0.26141845102476075,
+    "sharpe": 0.6505979828986497,
+    "rf": 0.054427860696517415
+  },
+  "bl_oos_roll | Post-COVID (część testu) | BL1 (Q = 0)": {
+    "n": 999,
+    "ret": 0.2305702257754061,
+    "cagr": 0.2276152254340158,
+    "risk": 0.22559023251047544,
+    "sharpe": 0.7808067003552974,
+    "rf": 0.054427860696517415
+  },
+  "bl_oos_roll | Post-COVID (część testu) | BL2 (Q = różnica historyczna)": {
+    "n": 999,
+    "ret": 0.18910194797960184,
+    "cagr": 0.1759605075221773,
+    "risk": 0.23241858912952953,
+    "sharpe": 0.5794462817603157,
+    "rf": 0.054427860696517415
+  },
+  "bl_oos_roll | Post-COVID (część testu) | EPOL": {
+    "n": 999,
+    "ret": 0.18148899854960523,
+    "cagr": 0.14918193535004742,
+    "risk": 0.29178489603396046,
+    "sharpe": 0.43546166912731266,
+    "rf": 0.054427860696517415
+  },
+  "bl_oos_roll_convention": "okno 756 sesji, przeliczenie co 252 sesje, wagi stałe w bloku z dziennym rebalansowaniem, Rf z okna estymacji (estymacja) i z okresu wyniku (Sharpe), bez kosztów",
+  "bl_oos_roll_n_estimations": 6,
+  "bl_sens | bazowy (c = 1, delta z danych) | Statyczny: COVID | BL1 (Q = 0)": {
+    "n": 462,
+    "cagr": 0.3658055908004698,
+    "risk": 0.28081583308181296,
+    "sharpe": 1.2450472234984653
+  },
+  "bl_sens | bazowy (c = 1, delta z danych) | Statyczny: COVID | BL2 (Q = różnica historyczna)": {
+    "n": 462,
+    "cagr": 0.30958431849128654,
+    "risk": 0.2911491313637007,
+    "sharpe": 1.066072022758546
+  },
+  "bl_sens | bazowy (c = 1, delta z danych) | Statyczny: Post-COVID | BL1 (Q = 0)": {
+    "n": 999,
+    "cagr": 0.2217253249207516,
+    "risk": 0.22819075668084438,
+    "sharpe": 0.7533280647463707
+  },
+  "bl_sens | bazowy (c = 1, delta z danych) | Statyczny: Post-COVID | BL2 (Q = różnica historyczna)": {
+    "n": 999,
+    "cagr": 0.18679088359368468,
+    "risk": 0.24953776926941404,
+    "sharpe": 0.5929958322142084
+  },
+  "bl_sens | bazowy (c = 1, delta z danych) | Kroczący: Cały test | BL1 (Q = 0)": {
+    "n": 1413,
+    "cagr": 0.2717699759169572,
+    "risk": 0.22736426295804862,
+    "sharpe": 1.0006940088356233
+  },
+  "bl_sens | bazowy (c = 1, delta z danych) | Kroczący: COVID (część testu) | BL1 (Q = 0)": {
+    "n": 414,
+    "cagr": 0.3849683900239609,
+    "risk": 0.23177485278620444,
+    "sharpe": 1.5157638027549496
+  },
+  "bl_sens | bazowy (c = 1, delta z danych) | Kroczący: Post-COVID (część testu) | BL1 (Q = 0)": {
+    "n": 999,
+    "cagr": 0.2276152254340158,
+    "risk": 0.22559023251047544,
+    "sharpe": 0.7808067003552974
+  },
+  "bl_sens | bazowy (c = 1, delta z danych) | Kroczący: Cały test | BL2 (Q = różnica historyczna)": {
+    "n": 1413,
+    "cagr": 0.18459922857341815,
+    "risk": 0.23598379593422195,
+    "sharpe": 0.671420287897316
+  },
+  "bl_sens | bazowy (c = 1, delta z danych) | Kroczący: COVID (część testu) | BL2 (Q = różnica historyczna)": {
+    "n": 414,
+    "cagr": 0.20570706928215388,
+    "risk": 0.24465567966805693,
+    "sharpe": 0.8813011576978187
+  },
+  "bl_sens | bazowy (c = 1, delta z danych) | Kroczący: Post-COVID (część testu) | BL2 (Q = różnica historyczna)": {
+    "n": 999,
+    "cagr": 0.1759605075221773,
+    "risk": 0.23241858912952953,
+    "sharpe": 0.5794462817603157
+  },
+  "bl_sens | c = 0.25 | Statyczny: COVID | BL1 (Q = 0)": {
+    "n": 462,
+    "cagr": 0.3611317984137301,
+    "risk": 0.27722884563336464,
+    "sharpe": 1.2452334287067441
+  },
+  "bl_sens | c = 0.25 | Statyczny: COVID | BL2 (Q = różnica historyczna)": {
+    "n": 462,
+    "cagr": 0.3131841271477487,
+    "risk": 0.2977737648449319,
+    "sharpe": 1.0580204721308908
+  },
+  "bl_sens | c = 0.25 | Statyczny: Post-COVID | BL1 (Q = 0)": {
+    "n": 999,
+    "cagr": 0.22204966998725606,
+    "risk": 0.22704611028253177,
+    "sharpe": 0.7571731995691009
+  },
+  "bl_sens | c = 0.25 | Statyczny: Post-COVID | BL2 (Q = różnica historyczna)": {
+    "n": 999,
+    "cagr": 0.1811028437407458,
+    "risk": 0.25294709124021414,
+    "sharpe": 0.5693774140683705
+  },
+  "bl_sens | c = 0.25 | Kroczący: Cały test | BL1 (Q = 0)": {
+    "n": 1413,
+    "cagr": 0.27272508596637035,
+    "risk": 0.22560733684411188,
+    "sharpe": 1.010119719130283
+  },
+  "bl_sens | c = 0.25 | Kroczący: COVID (część testu) | BL1 (Q = 0)": {
+    "n": 414,
+    "cagr": 0.37977024615320354,
+    "risk": 0.22667748455214992,
+    "sharpe": 1.5282021285512093
+  },
+  "bl_sens | c = 0.25 | Kroczący: Post-COVID (część testu) | BL1 (Q = 0)": {
+    "n": 999,
+    "cagr": 0.230836002525598,
+    "risk": 0.22524232801667474,
+    "sharpe": 0.7933539110448936
+  },
+  "bl_sens | c = 0.25 | Kroczący: Cały test | BL2 (Q = różnica historyczna)": {
+    "n": 1413,
+    "cagr": 0.18424908278701824,
+    "risk": 0.23921799261251875,
+    "sharpe": 0.6643253070009385
+  },
+  "bl_sens | c = 0.25 | Kroczący: COVID (część testu) | BL2 (Q = różnica historyczna)": {
+    "n": 414,
+    "cagr": 0.23857924141841114,
+    "risk": 0.24857772342991394,
+    "sharpe": 0.9795356290097441
+  },
+  "bl_sens | c = 0.25 | Kroczący: Post-COVID (część testu) | BL2 (Q = różnica historyczna)": {
+    "n": 999,
+    "cagr": 0.16243842567140643,
+    "risk": 0.2353466620106352,
+    "sharpe": 0.5260024299381616
+  },
+  "bl_sens | c = 4 | Statyczny: COVID | BL1 (Q = 0)": {
+    "n": 462,
+    "cagr": 0.3703565765591659,
+    "risk": 0.2847238313506037,
+    "sharpe": 1.243462042695726
+  },
+  "bl_sens | c = 4 | Statyczny: COVID | BL2 (Q = różnica historyczna)": {
+    "n": 462,
+    "cagr": 0.2993204718728033,
+    "risk": 0.2772627981158457,
+    "sharpe": 1.077113071370299
+  },
+  "bl_sens | c = 4 | Statyczny: Post-COVID | BL1 (Q = 0)": {
+    "n": 999,
+    "cagr": 0.22132305580449763,
+    "risk": 0.22961077122753523,
+    "sharpe": 0.7486225754907057
+  },
+  "bl_sens | c = 4 | Statyczny: Post-COVID | BL2 (Q = różnica historyczna)": {
+    "n": 999,
+    "cagr": 0.20062555381236025,
+    "risk": 0.24332741168558922,
+    "sharpe": 0.6495338121297081
+  },
+  "bl_sens | c = 4 | Kroczący: Cały test | BL1 (Q = 0)": {
+    "n": 1413,
+    "cagr": 0.2702540406464575,
+    "risk": 0.23105187099258875,
+    "sharpe": 0.9831281131144403
+  },
+  "bl_sens | c = 4 | Kroczący: COVID (część testu) | BL1 (Q = 0)": {
+    "n": 414,
+    "cagr": 0.3896394434078523,
+    "risk": 0.23845255896251016,
+    "sharpe": 1.4938941835199937
+  },
+  "bl_sens | c = 4 | Kroczący: Post-COVID (część testu) | BL1 (Q = 0)": {
+    "n": 999,
+    "cagr": 0.22383716471169568,
+    "risk": 0.2279935203257556,
+    "sharpe": 0.761371143771453
+  },
+  "bl_sens | c = 4 | Kroczący: Cały test | BL2 (Q = różnica historyczna)": {
+    "n": 1413,
+    "cagr": 0.2004473384436316,
+    "risk": 0.22765542489728932,
+    "sharpe": 0.7459686895339336
+  },
+  "bl_sens | c = 4 | Kroczący: COVID (część testu) | BL2 (Q = różnica historyczna)": {
+    "n": 414,
+    "cagr": 0.19268395456322396,
+    "risk": 0.22685084495410285,
+    "sharpe": 0.8842905990767463
+  },
+  "bl_sens | c = 4 | Kroczący: Post-COVID (część testu) | BL2 (Q = różnica historyczna)": {
+    "n": 999,
+    "cagr": 0.20367938796933993,
+    "risk": 0.22810117944259697,
+    "sharpe": 0.6882522256049506
+  },
+  "bl_sens | delta = 2.5 | Statyczny: COVID | BL1 (Q = 0)": {
+    "n": 462,
+    "cagr": 0.3658058716957062,
+    "risk": 0.28081587163881616,
+    "sharpe": 1.2450478254997677
+  },
+  "bl_sens | delta = 2.5 | Statyczny: COVID | BL2 (Q = różnica historyczna)": {
+    "n": 462,
+    "cagr": 0.29898426076997464,
+    "risk": 0.276921477723942,
+    "sharpe": 1.0771717988597067
+  },
+  "bl_sens | delta = 2.5 | Statyczny: Post-COVID | BL1 (Q = 0)": {
+    "n": 999,
+    "cagr": 0.22172512256161658,
+    "risk": 0.22819076892132145,
+    "sharpe": 0.7533273101469609
+  },
+  "bl_sens | delta = 2.5 | Statyczny: Post-COVID | BL2 (Q = różnica historyczna)": {
+    "n": 999,
+    "cagr": 0.20102447696107606,
+    "risk": 0.24319989909994094,
+    "sharpe": 0.6511149159743645
+  },
+  "bl_sens | delta = 2.5 | Kroczący: Cały test | BL1 (Q = 0)": {
+    "n": 1413,
+    "cagr": 0.2717698720940096,
+    "risk": 0.22736424581128298,
+    "sharpe": 1.0006937081079752
+  },
+  "bl_sens | delta = 2.5 | Kroczący: COVID (część testu) | BL1 (Q = 0)": {
+    "n": 414,
+    "cagr": 0.3849680823305608,
+    "risk": 0.23177480752924876,
+    "sharpe": 1.515763095004718
+  },
+  "bl_sens | delta = 2.5 | Kroczący: Post-COVID (część testu) | BL1 (Q = 0)": {
+    "n": 999,
+    "cagr": 0.22761519670904762,
+    "risk": 0.2255902274329275,
+    "sharpe": 0.7808066090095072
+  },
+  "bl_sens | delta = 2.5 | Kroczący: Cały test | BL2 (Q = różnica historyczna)": {
+    "n": 1413,
+    "cagr": 0.18403938821059507,
+    "risk": 0.23266671548558962,
+    "sharpe": 0.6756738665013834
+  },
+  "bl_sens | delta = 2.5 | Kroczący: COVID (część testu) | BL2 (Q = różnica historyczna)": {
+    "n": 414,
+    "cagr": 0.22776101948063587,
+    "risk": 0.229422846119909,
+    "sharpe": 1.0033501714624604
+  },
+  "bl_sens | delta = 2.5 | Kroczący: Post-COVID (część testu) | BL2 (Q = różnica historyczna)": {
+    "n": 999,
+    "cagr": 0.16638004189197808,
+    "risk": 0.23410559222059643,
+    "sharpe": 0.5419913738963748
+  },
+  "bl_sens | delta = 5 | Statyczny: COVID | BL1 (Q = 0)": {
+    "n": 462,
+    "cagr": 0.3658055885869069,
+    "risk": 0.28081585638317375,
+    "sharpe": 1.2450471379302415
+  },
+  "bl_sens | delta = 5 | Statyczny: COVID | BL2 (Q = różnica historyczna)": {
+    "n": 462,
+    "cagr": 0.2899734478430258,
+    "risk": 0.2698782639665514,
+    "sharpe": 1.0725271521689899
+  },
+  "bl_sens | delta = 5 | Statyczny: Post-COVID | BL1 (Q = 0)": {
+    "n": 999,
+    "cagr": 0.22172532036222625,
+    "risk": 0.22819076056910056,
+    "sharpe": 0.7533280393979017
+  },
+  "bl_sens | delta = 5 | Statyczny: Post-COVID | BL2 (Q = różnica historyczna)": {
+    "n": 999,
+    "cagr": 0.21075287727282488,
+    "risk": 0.2411492633258526,
+    "sharpe": 0.6881038803672266
+  },
+  "bl_sens | delta = 5 | Kroczący: Cały test | BL1 (Q = 0)": {
+    "n": 1413,
+    "cagr": 0.2717698335000518,
+    "risk": 0.22736426083932246,
+    "sharpe": 1.0006935231888872
+  },
+  "bl_sens | delta = 5 | Kroczący: COVID (część testu) | BL1 (Q = 0)": {
+    "n": 414,
+    "cagr": 0.3849680444340251,
+    "risk": 0.2317748385901349,
+    "sharpe": 1.5157628041034072
+  },
+  "bl_sens | delta = 5 | Kroczący: Post-COVID (część testu) | BL1 (Q = 0)": {
+    "n": 999,
+    "cagr": 0.22761515793700093,
+    "risk": 0.22559023565007144,
+    "sharpe": 0.7808064486181863
+  },
+  "bl_sens | delta = 5 | Kroczący: Cały test | BL2 (Q = różnica historyczna)": {
+    "n": 1413,
+    "cagr": 0.2038239473943484,
+    "risk": 0.22561978365624757,
+    "sharpe": 0.7631757106422562
+  },
+  "bl_sens | delta = 5 | Kroczący: COVID (część testu) | BL2 (Q = różnica historyczna)": {
+    "n": 414,
+    "cagr": 0.2212252854898189,
+    "risk": 0.22135596559680323,
+    "sharpe": 1.0076819899268752
+  },
+  "bl_sens | delta = 5 | Kroczący: Post-COVID (część testu) | BL2 (Q = różnica historyczna)": {
+    "n": 999,
+    "cagr": 0.19668545463599418,
+    "risk": 0.2274721124098442,
+    "sharpe": 0.6639452004349332
+  },
+  "bl_sens_stability | bazowy (c = 1, delta z danych) | BL1 (Q = 0)": 0.024941084257130153,
+  "bl_sens_stability | bazowy (c = 1, delta z danych) | BL2 (Q = różnica historyczna)": 0.24066191691861422,
+  "bl_sens_stability | c = 0.25 | BL1 (Q = 0)": 0.03990568468433343,
+  "bl_sens_stability | c = 0.25 | BL2 (Q = różnica historyczna)": 0.21949414481457485,
+  "bl_sens_stability | c = 4 | BL1 (Q = 0)": 0.009976372192479205,
+  "bl_sens_stability | c = 4 | BL2 (Q = różnica historyczna)": 0.13878252543239075,
+  "bl_sens_stability | delta = 2.5 | BL1 (Q = 0)": 0.024941040605170307,
+  "bl_sens_stability | delta = 2.5 | BL2 (Q = różnica historyczna)": 0.19658611791985128,
+  "bl_sens_stability | delta = 5 | BL1 (Q = 0)": 0.024941073267180185,
+  "bl_sens_stability | delta = 5 | BL2 (Q = różnica historyczna)": 0.11813697796325266,
+  "bl_sens_convention": "zmiana jednego parametru naraz: c w {0,25; 4} (delta z danych), delta w {2,5; 5} (c = 1); wariant bazowy c = 1, delta z danych; bez wyboru najlepszego wariantu po wynikach",
+  "bl_structure | Pre-COVID | BL1 (Q = 0)": {
+    "n_negative": 0,
+    "weight_energy_per_stock": 0.1287832423623577,
+    "weight_rest_per_stock": 0.15341256822823174
+  },
+  "bl_structure | Pre-COVID | BL2 (Q = różnica historyczna)": {
+    "n_negative": 3,
+    "weight_energy_per_stock": -1.246724456551525,
+    "weight_rest_per_stock": 1.1850433424136437
+  },
+  "bl_structure | Blok 1 | BL1 (Q = 0)": {
+    "n_negative": 0,
+    "weight_energy_per_stock": 0.11929452327375507,
+    "weight_rest_per_stock": 0.1605291075446837
+  },
+  "bl_structure | Blok 1 | BL2 (Q = różnica historyczna)": {
+    "n_negative": 3,
+    "weight_energy_per_stock": -0.9622717365515435,
+    "weight_rest_per_stock": 0.9717038024136575
+  },
+  "bl_structure | Blok 2 | BL1 (Q = 0)": {
+    "n_negative": 0,
+    "weight_energy_per_stock": 0.10302226946023929,
+    "weight_rest_per_stock": 0.17273329790482056
+  },
+  "bl_structure | Blok 2 | BL2 (Q = różnica historyczna)": {
+    "n_negative": 0,
+    "weight_energy_per_stock": 0.04496466878443801,
+    "weight_rest_per_stock": 0.2162764984116715
+  },
+  "bl_structure | Blok 3 | BL1 (Q = 0)": {
+    "n_negative": 0,
+    "weight_energy_per_stock": 0.09862469363567235,
+    "weight_rest_per_stock": 0.17603147977324576
+  },
+  "bl_structure | Blok 3 | BL2 (Q = różnica historyczna)": {
+    "n_negative": 0,
+    "weight_energy_per_stock": 0.10304728620848498,
+    "weight_rest_per_stock": 0.1727145353436363
+  },
+  "bl_structure | Blok 4 | BL1 (Q = 0)": {
+    "n_negative": 0,
+    "weight_energy_per_stock": 0.10312813093336783,
+    "weight_rest_per_stock": 0.1726539017999741
+  },
+  "bl_structure | Blok 4 | BL2 (Q = różnica historyczna)": {
+    "n_negative": 0,
+    "weight_energy_per_stock": 0.13960495941221143,
+    "weight_rest_per_stock": 0.14529628044084142
+  },
+  "bl_structure | Blok 5 | BL1 (Q = 0)": {
+    "n_negative": 0,
+    "weight_energy_per_stock": 0.11291849588926824,
+    "weight_rest_per_stock": 0.16531112808304882
+  },
+  "bl_structure | Blok 5 | BL2 (Q = różnica historyczna)": {
+    "n_negative": 3,
+    "weight_energy_per_stock": -0.00030272218578449446,
+    "weight_rest_per_stock": 0.25022704163933834
+  },
+  "bl_structure | Blok 6 | BL1 (Q = 0)": {
+    "n_negative": 0,
+    "weight_energy_per_stock": 0.11952330421164965,
+    "weight_rest_per_stock": 0.16035752184126273
+  },
+  "bl_structure | Blok 6 | BL2 (Q = różnica historyczna)": {
+    "n_negative": 0,
+    "weight_energy_per_stock": 0.05195920680164154,
+    "weight_rest_per_stock": 0.21103059489876885
+  },
+  "bl_n_configurations": 10,
+  "bl_n_delta_fallback_windows": 0
+}

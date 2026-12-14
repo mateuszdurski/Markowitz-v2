@@ -1,0 +1,91 @@
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Ustalenie</th>
+      <th>Uwagi</th>
+    </tr>
+    <tr>
+      <th>Element</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Prior</th>
+      <td>wagi 1/N (uproszczenie; kapitalizacje nie użyte)</td>
+      <td>pi = delta * Sigma * w_eq (nadwyżka ponad Rf)</td>
+    </tr>
+    <tr>
+      <th>delta</th>
+      <td>z okna estymacji: (zwrot 1/N - Rf) / wariancja 1/N</td>
+      <td>awaryjnie 2.5 gdy &lt;= 0; użyte w 0 oknach</td>
+    </tr>
+    <tr>
+      <th>tau</th>
+      <td>1 / T (T = liczba zwrotów okna estymacji)</td>
+      <td>kontrola tau w [0.01, 0.05, 0.25, 1.0]: wynik niezależny od tau (Omega proporcjonalna do tau)</td>
+    </tr>
+    <tr>
+      <th>Poglądy</th>
+      <td>jeden pogląd względny: energia (Orlen, PGE, Tauron) vs reszta; P: +1/3 i -1/4</td>
+      <td>ustalone przed wynikami</td>
+    </tr>
+    <tr>
+      <th>BL1</th>
+      <td>Q = 0 (hipoteza z góry: energia = reszta)</td>
+      <td>bez danych z okresu testu</td>
+    </tr>
+    <tr>
+      <th>BL2</th>
+      <td>Q = historyczna różnica średnich energia - reszta z okna estymacji</td>
+      <td>te same dane co mu w MSR; bez danych z okresu testu</td>
+    </tr>
+    <tr>
+      <th>Omega</th>
+      <td>c * P * (tau * Sigma) * P', c = 1.0</td>
+      <td>wzór nie zweryfikowany źródłowo</td>
+    </tr>
+    <tr>
+      <th>Portfel BL</th>
+      <td>MSR (SLSQP, long-only, suma wag 1, bez limitów) na zwrotach posteriora</td>
+      <td>bez kowariancji niepewności posteriora</td>
+    </tr>
+    <tr>
+      <th>Rf</th>
+      <td>POLONIA: średnia z okna estymacji (delta, MSR); z okresu wyniku (Sharpe)</td>
+      <td>jak w 03</td>
+    </tr>
+    <tr>
+      <th>Test poza próbą</th>
+      <td>statyczny: estymacja Pre-COVID; kroczący: 756 sesji, przeliczenie co 252, 6 estymacji</td>
+      <td>dzienne rebalansowanie, bez kosztów; jedna ścieżka</td>
+    </tr>
+    <tr>
+      <th>Odniesienie</th>
+      <td>1/N, MVP, MSR (przeliczone tym samym kodem i zgodne z 03), EPOL</td>
+      <td>bez wariantu bez energii dla BL</td>
+    </tr>
+    <tr>
+      <th>Wrażliwość</th>
+      <td>c w [0.25, 4.0] (delta z danych); delta w [2.5, 5.0] (c = 1.0)</td>
+      <td>zmiana jednego parametru naraz; bez wyboru najlepszego wariantu</td>
+    </tr>
+    <tr>
+      <th>Liczba konfiguracji BL</th>
+      <td>2 poglądy x 5 scenariuszy = 10</td>
+      <td>w tym 2 bazowe i 8 wrażliwości</td>
+    </tr>
+    <tr>
+      <th>Zmiany parametrów BL po zobaczeniu wyników</th>
+      <td>brak</td>
+      <td>zmiany techniczne kodu: CAGR jak w 03, osobne pliki bl_, tolerancje kontroli</td>
+    </tr>
+    <tr>
+      <th>Nie zweryfikowano źródłowo</th>
+      <td>wzór Omega i skracanie tau, pominięcie kowariancji posteriora, przybliżenie prior 1/N</td>
+      <td>zob. README</td>
+    </tr>
+  </tbody>
+</table>

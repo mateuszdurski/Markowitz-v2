@@ -1,0 +1,471 @@
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th></th>
+      <th></th>
+      <th>N sesji</th>
+      <th>CAGR</th>
+      <th>Ryzyko</th>
+      <th>Sharpe</th>
+      <th>Rf okna</th>
+    </tr>
+    <tr>
+      <th>Scenariusz</th>
+      <th>Okres</th>
+      <th>Wariant</th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th rowspan="10" valign="top">bazowy (c = 1, delta z danych)</th>
+      <th rowspan="2" valign="top">Statyczny: COVID</th>
+      <th>BL1 (Q = 0)</th>
+      <td>462</td>
+      <td>0.365806</td>
+      <td>0.280816</td>
+      <td>1.245047</td>
+      <td>0.001813</td>
+    </tr>
+    <tr>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>462</td>
+      <td>0.309584</td>
+      <td>0.291149</td>
+      <td>1.066072</td>
+      <td>0.001813</td>
+    </tr>
+    <tr>
+      <th rowspan="2" valign="top">Statyczny: Post-COVID</th>
+      <th>BL1 (Q = 0)</th>
+      <td>999</td>
+      <td>0.221725</td>
+      <td>0.228191</td>
+      <td>0.753328</td>
+      <td>0.054428</td>
+    </tr>
+    <tr>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>999</td>
+      <td>0.186791</td>
+      <td>0.249538</td>
+      <td>0.592996</td>
+      <td>0.054428</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Cały test</th>
+      <th>BL1 (Q = 0)</th>
+      <td>1413</td>
+      <td>0.271770</td>
+      <td>0.227364</td>
+      <td>1.000694</td>
+      <td>0.038792</td>
+    </tr>
+    <tr>
+      <th>Kroczący: COVID (część testu)</th>
+      <th>BL1 (Q = 0)</th>
+      <td>414</td>
+      <td>0.384968</td>
+      <td>0.231775</td>
+      <td>1.515764</td>
+      <td>0.001250</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Post-COVID (część testu)</th>
+      <th>BL1 (Q = 0)</th>
+      <td>999</td>
+      <td>0.227615</td>
+      <td>0.225590</td>
+      <td>0.780807</td>
+      <td>0.054428</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Cały test</th>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>1413</td>
+      <td>0.184599</td>
+      <td>0.235984</td>
+      <td>0.671420</td>
+      <td>0.038792</td>
+    </tr>
+    <tr>
+      <th>Kroczący: COVID (część testu)</th>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>414</td>
+      <td>0.205707</td>
+      <td>0.244656</td>
+      <td>0.881301</td>
+      <td>0.001250</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Post-COVID (część testu)</th>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>999</td>
+      <td>0.175961</td>
+      <td>0.232419</td>
+      <td>0.579446</td>
+      <td>0.054428</td>
+    </tr>
+    <tr>
+      <th rowspan="10" valign="top">c = 0.25</th>
+      <th rowspan="2" valign="top">Statyczny: COVID</th>
+      <th>BL1 (Q = 0)</th>
+      <td>462</td>
+      <td>0.361132</td>
+      <td>0.277229</td>
+      <td>1.245233</td>
+      <td>0.001813</td>
+    </tr>
+    <tr>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>462</td>
+      <td>0.313184</td>
+      <td>0.297774</td>
+      <td>1.058020</td>
+      <td>0.001813</td>
+    </tr>
+    <tr>
+      <th rowspan="2" valign="top">Statyczny: Post-COVID</th>
+      <th>BL1 (Q = 0)</th>
+      <td>999</td>
+      <td>0.222050</td>
+      <td>0.227046</td>
+      <td>0.757173</td>
+      <td>0.054428</td>
+    </tr>
+    <tr>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>999</td>
+      <td>0.181103</td>
+      <td>0.252947</td>
+      <td>0.569377</td>
+      <td>0.054428</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Cały test</th>
+      <th>BL1 (Q = 0)</th>
+      <td>1413</td>
+      <td>0.272725</td>
+      <td>0.225607</td>
+      <td>1.010120</td>
+      <td>0.038792</td>
+    </tr>
+    <tr>
+      <th>Kroczący: COVID (część testu)</th>
+      <th>BL1 (Q = 0)</th>
+      <td>414</td>
+      <td>0.379770</td>
+      <td>0.226677</td>
+      <td>1.528202</td>
+      <td>0.001250</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Post-COVID (część testu)</th>
+      <th>BL1 (Q = 0)</th>
+      <td>999</td>
+      <td>0.230836</td>
+      <td>0.225242</td>
+      <td>0.793354</td>
+      <td>0.054428</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Cały test</th>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>1413</td>
+      <td>0.184249</td>
+      <td>0.239218</td>
+      <td>0.664325</td>
+      <td>0.038792</td>
+    </tr>
+    <tr>
+      <th>Kroczący: COVID (część testu)</th>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>414</td>
+      <td>0.238579</td>
+      <td>0.248578</td>
+      <td>0.979536</td>
+      <td>0.001250</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Post-COVID (część testu)</th>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>999</td>
+      <td>0.162438</td>
+      <td>0.235347</td>
+      <td>0.526002</td>
+      <td>0.054428</td>
+    </tr>
+    <tr>
+      <th rowspan="10" valign="top">c = 4</th>
+      <th rowspan="2" valign="top">Statyczny: COVID</th>
+      <th>BL1 (Q = 0)</th>
+      <td>462</td>
+      <td>0.370357</td>
+      <td>0.284724</td>
+      <td>1.243462</td>
+      <td>0.001813</td>
+    </tr>
+    <tr>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>462</td>
+      <td>0.299320</td>
+      <td>0.277263</td>
+      <td>1.077113</td>
+      <td>0.001813</td>
+    </tr>
+    <tr>
+      <th rowspan="2" valign="top">Statyczny: Post-COVID</th>
+      <th>BL1 (Q = 0)</th>
+      <td>999</td>
+      <td>0.221323</td>
+      <td>0.229611</td>
+      <td>0.748623</td>
+      <td>0.054428</td>
+    </tr>
+    <tr>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>999</td>
+      <td>0.200626</td>
+      <td>0.243327</td>
+      <td>0.649534</td>
+      <td>0.054428</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Cały test</th>
+      <th>BL1 (Q = 0)</th>
+      <td>1413</td>
+      <td>0.270254</td>
+      <td>0.231052</td>
+      <td>0.983128</td>
+      <td>0.038792</td>
+    </tr>
+    <tr>
+      <th>Kroczący: COVID (część testu)</th>
+      <th>BL1 (Q = 0)</th>
+      <td>414</td>
+      <td>0.389639</td>
+      <td>0.238453</td>
+      <td>1.493894</td>
+      <td>0.001250</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Post-COVID (część testu)</th>
+      <th>BL1 (Q = 0)</th>
+      <td>999</td>
+      <td>0.223837</td>
+      <td>0.227994</td>
+      <td>0.761371</td>
+      <td>0.054428</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Cały test</th>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>1413</td>
+      <td>0.200447</td>
+      <td>0.227655</td>
+      <td>0.745969</td>
+      <td>0.038792</td>
+    </tr>
+    <tr>
+      <th>Kroczący: COVID (część testu)</th>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>414</td>
+      <td>0.192684</td>
+      <td>0.226851</td>
+      <td>0.884291</td>
+      <td>0.001250</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Post-COVID (część testu)</th>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>999</td>
+      <td>0.203679</td>
+      <td>0.228101</td>
+      <td>0.688252</td>
+      <td>0.054428</td>
+    </tr>
+    <tr>
+      <th rowspan="10" valign="top">delta = 2.5</th>
+      <th rowspan="2" valign="top">Statyczny: COVID</th>
+      <th>BL1 (Q = 0)</th>
+      <td>462</td>
+      <td>0.365806</td>
+      <td>0.280816</td>
+      <td>1.245048</td>
+      <td>0.001813</td>
+    </tr>
+    <tr>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>462</td>
+      <td>0.298984</td>
+      <td>0.276921</td>
+      <td>1.077172</td>
+      <td>0.001813</td>
+    </tr>
+    <tr>
+      <th rowspan="2" valign="top">Statyczny: Post-COVID</th>
+      <th>BL1 (Q = 0)</th>
+      <td>999</td>
+      <td>0.221725</td>
+      <td>0.228191</td>
+      <td>0.753327</td>
+      <td>0.054428</td>
+    </tr>
+    <tr>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>999</td>
+      <td>0.201024</td>
+      <td>0.243200</td>
+      <td>0.651115</td>
+      <td>0.054428</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Cały test</th>
+      <th>BL1 (Q = 0)</th>
+      <td>1413</td>
+      <td>0.271770</td>
+      <td>0.227364</td>
+      <td>1.000694</td>
+      <td>0.038792</td>
+    </tr>
+    <tr>
+      <th>Kroczący: COVID (część testu)</th>
+      <th>BL1 (Q = 0)</th>
+      <td>414</td>
+      <td>0.384968</td>
+      <td>0.231775</td>
+      <td>1.515763</td>
+      <td>0.001250</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Post-COVID (część testu)</th>
+      <th>BL1 (Q = 0)</th>
+      <td>999</td>
+      <td>0.227615</td>
+      <td>0.225590</td>
+      <td>0.780807</td>
+      <td>0.054428</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Cały test</th>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>1413</td>
+      <td>0.184039</td>
+      <td>0.232667</td>
+      <td>0.675674</td>
+      <td>0.038792</td>
+    </tr>
+    <tr>
+      <th>Kroczący: COVID (część testu)</th>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>414</td>
+      <td>0.227761</td>
+      <td>0.229423</td>
+      <td>1.003350</td>
+      <td>0.001250</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Post-COVID (część testu)</th>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>999</td>
+      <td>0.166380</td>
+      <td>0.234106</td>
+      <td>0.541991</td>
+      <td>0.054428</td>
+    </tr>
+    <tr>
+      <th rowspan="10" valign="top">delta = 5</th>
+      <th rowspan="2" valign="top">Statyczny: COVID</th>
+      <th>BL1 (Q = 0)</th>
+      <td>462</td>
+      <td>0.365806</td>
+      <td>0.280816</td>
+      <td>1.245047</td>
+      <td>0.001813</td>
+    </tr>
+    <tr>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>462</td>
+      <td>0.289973</td>
+      <td>0.269878</td>
+      <td>1.072527</td>
+      <td>0.001813</td>
+    </tr>
+    <tr>
+      <th rowspan="2" valign="top">Statyczny: Post-COVID</th>
+      <th>BL1 (Q = 0)</th>
+      <td>999</td>
+      <td>0.221725</td>
+      <td>0.228191</td>
+      <td>0.753328</td>
+      <td>0.054428</td>
+    </tr>
+    <tr>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>999</td>
+      <td>0.210753</td>
+      <td>0.241149</td>
+      <td>0.688104</td>
+      <td>0.054428</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Cały test</th>
+      <th>BL1 (Q = 0)</th>
+      <td>1413</td>
+      <td>0.271770</td>
+      <td>0.227364</td>
+      <td>1.000694</td>
+      <td>0.038792</td>
+    </tr>
+    <tr>
+      <th>Kroczący: COVID (część testu)</th>
+      <th>BL1 (Q = 0)</th>
+      <td>414</td>
+      <td>0.384968</td>
+      <td>0.231775</td>
+      <td>1.515763</td>
+      <td>0.001250</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Post-COVID (część testu)</th>
+      <th>BL1 (Q = 0)</th>
+      <td>999</td>
+      <td>0.227615</td>
+      <td>0.225590</td>
+      <td>0.780806</td>
+      <td>0.054428</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Cały test</th>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>1413</td>
+      <td>0.203824</td>
+      <td>0.225620</td>
+      <td>0.763176</td>
+      <td>0.038792</td>
+    </tr>
+    <tr>
+      <th>Kroczący: COVID (część testu)</th>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>414</td>
+      <td>0.221225</td>
+      <td>0.221356</td>
+      <td>1.007682</td>
+      <td>0.001250</td>
+    </tr>
+    <tr>
+      <th>Kroczący: Post-COVID (część testu)</th>
+      <th>BL2 (Q = różnica historyczna)</th>
+      <td>999</td>
+      <td>0.196685</td>
+      <td>0.227472</td>
+      <td>0.663945</td>
+      <td>0.054428</td>
+    </tr>
+  </tbody>
+</table>

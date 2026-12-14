@@ -1,0 +1,16 @@
+Element,Ustalenie,Uwagi
+Prior,wagi 1/N (uproszczenie; kapitalizacje nie użyte),pi = delta * Sigma * w_eq (nadwyżka ponad Rf)
+delta,z okna estymacji: (zwrot 1/N - Rf) / wariancja 1/N,awaryjnie 2.5 gdy <= 0; użyte w 0 oknach
+tau,1 / T (T = liczba zwrotów okna estymacji),"kontrola tau w [0.01, 0.05, 0.25, 1.0]: wynik niezależny od tau (Omega proporcjonalna do tau)"
+Poglądy,"jeden pogląd względny: energia (Orlen, PGE, Tauron) vs reszta; P: +1/3 i -1/4",ustalone przed wynikami
+BL1,Q = 0 (hipoteza z góry: energia = reszta),bez danych z okresu testu
+BL2,Q = historyczna różnica średnich energia - reszta z okna estymacji,te same dane co mu w MSR; bez danych z okresu testu
+Omega,"c * P * (tau * Sigma) * P', c = 1.0",wzór nie zweryfikowany źródłowo
+Portfel BL,"MSR (SLSQP, long-only, suma wag 1, bez limitów) na zwrotach posteriora",bez kowariancji niepewności posteriora
+Rf,"POLONIA: średnia z okna estymacji (delta, MSR); z okresu wyniku (Sharpe)",jak w 03
+Test poza próbą,"statyczny: estymacja Pre-COVID; kroczący: 756 sesji, przeliczenie co 252, 6 estymacji","dzienne rebalansowanie, bez kosztów; jedna ścieżka"
+Odniesienie,"1/N, MVP, MSR (przeliczone tym samym kodem i zgodne z 03), EPOL",bez wariantu bez energii dla BL
+Wrażliwość,"c w [0.25, 4.0] (delta z danych); delta w [2.5, 5.0] (c = 1.0)",zmiana jednego parametru naraz; bez wyboru najlepszego wariantu
+Liczba konfiguracji BL,2 poglądy x 5 scenariuszy = 10,w tym 2 bazowe i 8 wrażliwości
+Zmiany parametrów BL po zobaczeniu wyników,brak,"zmiany techniczne kodu: CAGR jak w 03, osobne pliki bl_, tolerancje kontroli"
+Nie zweryfikowano źródłowo,"wzór Omega i skracanie tau, pominięcie kowariancji posteriora, przybliżenie prior 1/N",zob. README
