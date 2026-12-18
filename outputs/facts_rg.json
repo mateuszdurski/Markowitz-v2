@@ -1,0 +1,396 @@
+{
+  "params": {
+    "universe": "wariant A: 7 spolek",
+    "rf": "srednia POLONIA rezimu; kontrola MSR przy Rf calego okna",
+    "covariance": "klasyczna (glowna), Ledoit-Wolf per rezim (test)",
+    "frontier_points": 50,
+    "risk_steps": [
+      0.02,
+      0.05
+    ],
+    "targets_q2": [
+      0.23,
+      0.25,
+      0.28,
+      0.31
+    ],
+    "bootstrap": {
+      "block": 21,
+      "block_check": 63,
+      "n": 1000,
+      "seed": 42,
+      "interval": [
+        5,
+        95
+      ]
+    },
+    "date_variants": [
+      "W1 bez marca 2020",
+      "W2 start COVID -21",
+      "W3 start COVID +21",
+      "W4 start Post -21",
+      "W5 start Post +21"
+    ],
+    "tail": "VaR 95%, CVaR 95% (historyczne, dzienne), max obsuniecie; MVP, MSR, 1/N"
+  },
+  "regimes": {
+    "Pre-COVID": {
+      "n": 708,
+      "rf": 0.013751460361613352,
+      "mu": {
+        "Orlen": -0.1474442777001853,
+        "PGE": -0.294400768988158,
+        "Tauron": -0.32342146511758496,
+        "PKOBP": 0.012715603439549182,
+        "Dino": 0.534377247094621,
+        "CD_Projekt": 0.5553663314522986,
+        "Budimex": -0.010203424766938692
+      },
+      "risk": {
+        "Orlen": 0.3271132014233653,
+        "PGE": 0.3440858405382356,
+        "Tauron": 0.34103306742951145,
+        "PKOBP": 0.2549328217349893,
+        "Dino": 0.35975703830197364,
+        "CD_Projekt": 0.3999590077239634,
+        "Budimex": 0.3537645001810047
+      },
+      "corr_groups": {
+        "energia-energia": 0.3197735484448487,
+        "energia-reszta": 0.170402648602474,
+        "reszta-reszta": 0.13910274860908164
+      }
+    },
+    "COVID": {
+      "n": 462,
+      "rf": 0.0018128205128205128,
+      "mu": {
+        "Orlen": 0.24524132020124362,
+        "PGE": 0.49810947155814256,
+        "Tauron": 0.6317648722897363,
+        "PKOBP": 0.2733043085738253,
+        "Dino": 0.5993946788485002,
+        "CD_Projekt": -0.02236779080556973,
+        "Budimex": 0.28614638985266533
+      },
+      "risk": {
+        "Orlen": 0.4015210480153822,
+        "PGE": 0.6012278354014143,
+        "Tauron": 0.5574582889411027,
+        "PKOBP": 0.3891168062716851,
+        "Dino": 0.4012460460493408,
+        "CD_Projekt": 0.568239965669266,
+        "Budimex": 0.38085047702100633
+      },
+      "corr_groups": {
+        "energia-energia": 0.5180076048682674,
+        "energia-reszta": 0.22779250522086136,
+        "reszta-reszta": 0.15916482107124544
+      }
+    },
+    "Post-COVID": {
+      "n": 999,
+      "rf": 0.054427860696517415,
+      "mu": {
+        "Orlen": 0.18322185955732523,
+        "PGE": 0.10913038664329283,
+        "Tauron": 0.38585967393496573,
+        "PKOBP": 0.27913353767839205,
+        "Dino": 0.08900066761273959,
+        "CD_Projekt": 0.1459937053189301,
+        "Budimex": 0.39184758742371256
+      },
+      "risk": {
+        "Orlen": 0.31503173509350163,
+        "PGE": 0.41856215215154535,
+        "Tauron": 0.4220855221774057,
+        "PKOBP": 0.3538018142998866,
+        "Dino": 0.3433640393902007,
+        "CD_Projekt": 0.40678460653291104,
+        "Budimex": 0.3691887327670749
+      },
+      "corr_groups": {
+        "energia-energia": 0.5275885380387079,
+        "energia-reszta": 0.22231469076671642,
+        "reszta-reszta": 0.23966819375513174
+      }
+    }
+  },
+  "opt_stats": [
+    {
+      "Reżim": "Pre-COVID",
+      "Portfel": "MVP",
+      "Zwrot": 0.057220838344538345,
+      "Ryzyko": 0.1782502722488573,
+      "Sharpe": 0.24386710569640468,
+      "Udział energii": 0.31004214753491893,
+      "Rf": 0.013751460361613352
+    },
+    {
+      "Reżim": "Pre-COVID",
+      "Portfel": "MSR",
+      "Zwrot": 0.543844893619857,
+      "Ryzyko": 0.28711581000188685,
+      "Sharpe": 1.8462704413761124,
+      "Udział energii": 8.264526795544783e-16,
+      "Rf": 0.013751460361613352
+    },
+    {
+      "Reżim": "COVID",
+      "Portfel": "MVP",
+      "Zwrot": 0.34602756576660504,
+      "Ryzyko": 0.24495656701550284,
+      "Sharpe": 1.405207255505013,
+      "Udział energii": 0.20348683775370785,
+      "Rf": 0.0018128205128205128
+    },
+    {
+      "Reżim": "COVID",
+      "Portfel": "MSR",
+      "Zwrot": 0.5212334226567434,
+      "Ryzyko": 0.29129321992492907,
+      "Sharpe": 1.7831537660841743,
+      "Udział energii": 0.25341480725653054,
+      "Rf": 0.0018128205128205128
+    },
+    {
+      "Reżim": "Post-COVID",
+      "Portfel": "MVP",
+      "Zwrot": 0.2294474246691858,
+      "Ryzyko": 0.21774214049035132,
+      "Sharpe": 0.8037927962797073,
+      "Udział energii": 0.3516871137116969,
+      "Rf": 0.054427860696517415
+    },
+    {
+      "Reżim": "Post-COVID",
+      "Portfel": "MSR",
+      "Zwrot": 0.36909816834682363,
+      "Ryzyko": 0.2695082470653376,
+      "Sharpe": 1.167572091306059,
+      "Udział energii": 0.34518539787867264,
+      "Rf": 0.054427860696517415
+    }
+  ],
+  "lw_shrinkage": {
+    "Pre-COVID": 0.0476635186836687,
+    "COVID": 0.05682694111862476,
+    "Post-COVID": 0.02644202877131419
+  },
+  "turnover": [
+    {
+      "Para": "Pre-COVID → COVID",
+      "Portfel": "MVP",
+      "Turnover": 0.25828159023347086,
+      "Zmiana udziału energii": -10.655530978121108
+    },
+    {
+      "Para": "COVID → Post-COVID",
+      "Portfel": "MVP",
+      "Turnover": 0.21018052027276432,
+      "Zmiana udziału energii": 14.820027595798907
+    },
+    {
+      "Para": "Pre-COVID → Post-COVID",
+      "Portfel": "MVP",
+      "Turnover": 0.31137891057417444,
+      "Zmiana udziału energii": 4.164496617677798
+    },
+    {
+      "Para": "Pre-COVID → COVID",
+      "Portfel": "MSR",
+      "Turnover": 0.49349705668384786,
+      "Zmiana udziału energii": 25.34148072565297
+    },
+    {
+      "Para": "COVID → Post-COVID",
+      "Portfel": "MSR",
+      "Turnover": 0.5336936983588189,
+      "Zmiana udziału energii": 9.17705906221421
+    },
+    {
+      "Para": "Pre-COVID → Post-COVID",
+      "Portfel": "MSR",
+      "Turnover": 0.9999999999999999,
+      "Zmiana udziału energii": 34.518539787867184
+    }
+  ],
+  "reuse_cost": [
+    {
+      "Wagi z": "Pre-COVID",
+      "Oceniane w": "COVID",
+      "Portfel": "MVP",
+      "Zwrot": 0.3534436372189247,
+      "CAGR": 0.37232480019781855,
+      "Ryzyko": 0.2705221406826866,
+      "Sharpe": 1.299822690367349,
+      "Zwrot opt.": 0.3460275657666051,
+      "Ryzyko opt.": 0.24495656701550286,
+      "Sharpe opt.": 1.405207255505013,
+      "Różnica ryzyka": 2.556557366718373,
+      "Różnica Sharpe": -0.10538456513766392
+    },
+    {
+      "Wagi z": "Pre-COVID",
+      "Oceniane w": "COVID",
+      "Portfel": "MSR",
+      "Zwrot": 0.31893331211957937,
+      "CAGR": 0.2852310581219244,
+      "Ryzyko": 0.36851682129106195,
+      "Sharpe": 0.8605319303899313,
+      "Zwrot opt.": 0.5212334226567434,
+      "Ryzyko opt.": 0.29129321992492907,
+      "Sharpe opt.": 1.7831537660841743,
+      "Różnica ryzyka": 7.722360136613288,
+      "Różnica Sharpe": -0.922621835694243
+    },
+    {
+      "Wagi z": "COVID",
+      "Oceniane w": "Post-COVID",
+      "Portfel": "MVP",
+      "Zwrot": 0.24196151441930505,
+      "CAGR": 0.24159685220108384,
+      "Ryzyko": 0.2258599234481937,
+      "Sharpe": 0.8303095602784214,
+      "Zwrot opt.": 0.22944742466918577,
+      "Ryzyko opt.": 0.21774214049035132,
+      "Sharpe opt.": 0.8037927962797072,
+      "Różnica ryzyka": 0.8117782957842379,
+      "Różnica Sharpe": 0.026516763998714166
+    },
+    {
+      "Wagi z": "COVID",
+      "Oceniane w": "Post-COVID",
+      "Portfel": "MSR",
+      "Zwrot": 0.2257301364633122,
+      "CAGR": 0.2152746250907689,
+      "Ryzyko": 0.24783739291708742,
+      "Sharpe": 0.6911881768547451,
+      "Zwrot opt.": 0.36909816834682363,
+      "Ryzyko opt.": 0.2695082470653376,
+      "Sharpe opt.": 1.167572091306059,
+      "Różnica ryzyka": -2.167085414825018,
+      "Różnica Sharpe": -0.4763839144513139
+    },
+    {
+      "Wagi z": "Pre-COVID",
+      "Oceniane w": "Post-COVID",
+      "Portfel": "MVP",
+      "Zwrot": 0.23159196750935127,
+      "CAGR": 0.2273481514446889,
+      "Ryzyko": 0.23093838464264643,
+      "Sharpe": 0.7671488093543964,
+      "Zwrot opt.": 0.22944742466918577,
+      "Ryzyko opt.": 0.21774214049035132,
+      "Sharpe opt.": 0.8037927962797072,
+      "Różnica ryzyka": 1.3196244152295118,
+      "Różnica Sharpe": -0.03664398692531079
+    },
+    {
+      "Wagi z": "Pre-COVID",
+      "Oceniane w": "Post-COVID",
+      "Portfel": "MSR",
+      "Zwrot": 0.11470878933003195,
+      "CAGR": 0.07485524162603663,
+      "Ryzyko": 0.2916768858671519,
+      "Sharpe": 0.20667022844233973,
+      "Zwrot opt.": 0.36909816834682363,
+      "Ryzyko opt.": 0.2695082470653376,
+      "Sharpe opt.": 1.167572091306059,
+      "Różnica ryzyka": 2.21686388018143,
+      "Różnica Sharpe": -0.9609018628637193
+    }
+  ],
+  "date_sensitivity": true,
+  "configurations": 10,
+  "changes_after_results": [
+    "Kosmetyka: brakujące wartości w tabelach tekstowych wyświetlane jako \"-\" (na_rep w print_pct_table); dotyczy tabeli celów Q2",
+    "Kosmetyka: etykiety \"-0.0\" na heatmapie zmian wag zastąpione \"0.0\"",
+    "Kosmetyka: tabela różnic bootstrapu drukowana funkcją fmt_float2 (bez lambdy i bez \"-0.00\")",
+    "Odporność kodu: granice przedziałów bootstrapu zaokrąglone do 9 miejsc przed oceną \"przedział bez zera\"; wyniki bez zmian (potwierdzone ponownym uruchomieniem)",
+    "Porządki: import PercentFormatter w komórce konfiguracji, długie komórki podzielone, dodana kontrola plików rg_ spoza rejestru; bez wpływu na wyniki"
+  ],
+  "tail_risk": [
+    {
+      "Reżim": "Pre-COVID",
+      "Portfel": "MVP",
+      "Ryzyko": 0.17825027224885734,
+      "VaR 95% (dzienny)": 0.01898985210347092,
+      "CVaR 95% (dzienny)": 0.025539071463022922,
+      "Maks. obsunięcie": 0.19600216598957942,
+      "Sesji w ogonie": 36
+    },
+    {
+      "Reżim": "Pre-COVID",
+      "Portfel": "MSR",
+      "Ryzyko": 0.2871158100018869,
+      "VaR 95% (dzienny)": 0.02624596360717595,
+      "CVaR 95% (dzienny)": 0.037793344780431434,
+      "Maks. obsunięcie": 0.2816225561211181,
+      "Sesji w ogonie": 36
+    },
+    {
+      "Reżim": "Pre-COVID",
+      "Portfel": "1/N",
+      "Ryzyko": 0.18537858996606596,
+      "VaR 95% (dzienny)": 0.01939308857222655,
+      "CVaR 95% (dzienny)": 0.0264735672078293,
+      "Maks. obsunięcie": 0.22115188787740436,
+      "Sesji w ogonie": 36
+    },
+    {
+      "Reżim": "COVID",
+      "Portfel": "MVP",
+      "Ryzyko": 0.24495656701550286,
+      "VaR 95% (dzienny)": 0.02069903572513725,
+      "CVaR 95% (dzienny)": 0.03172979008232386,
+      "Maks. obsunięcie": 0.2256356952728853,
+      "Sesji w ogonie": 24
+    },
+    {
+      "Reżim": "COVID",
+      "Portfel": "MSR",
+      "Ryzyko": 0.29129321992492907,
+      "VaR 95% (dzienny)": 0.020620394360016878,
+      "CVaR 95% (dzienny)": 0.03595347999545547,
+      "Maks. obsunięcie": 0.21436878275326043,
+      "Sesji w ogonie": 24
+    },
+    {
+      "Reżim": "COVID",
+      "Portfel": "1/N",
+      "Ryzyko": 0.2875014962116591,
+      "VaR 95% (dzienny)": 0.021900613851398763,
+      "CVaR 95% (dzienny)": 0.03793260296042921,
+      "Maks. obsunięcie": 0.27817015628493413,
+      "Sesji w ogonie": 24
+    },
+    {
+      "Reżim": "Post-COVID",
+      "Portfel": "MVP",
+      "Ryzyko": 0.21774214049035132,
+      "VaR 95% (dzienny)": 0.021775571490984955,
+      "CVaR 95% (dzienny)": 0.028166251016137015,
+      "Maks. obsunięcie": 0.24993024023803934,
+      "Sesji w ogonie": 50
+    },
+    {
+      "Reżim": "Post-COVID",
+      "Portfel": "MSR",
+      "Ryzyko": 0.2695082470653376,
+      "VaR 95% (dzienny)": 0.025642142418102705,
+      "CVaR 95% (dzienny)": 0.034315473180934156,
+      "Maks. obsunięcie": 0.255458298548942,
+      "Sesji w ogonie": 50
+    },
+    {
+      "Reżim": "Post-COVID",
+      "Portfel": "1/N",
+      "Ryzyko": 0.23070813365138496,
+      "VaR 95% (dzienny)": 0.022634686676555583,
+      "CVaR 95% (dzienny)": 0.029380164872473812,
+      "Maks. obsunięcie": 0.29400048126150213,
+      "Sesji w ogonie": 50
+    }
+  ]
+}

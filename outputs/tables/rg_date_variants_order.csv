@@ -1,0 +1,19 @@
+Miara,Wariant,Kolejność,Zmiana vs bazowy
+Ryzyko MVP,Bazowy,Pre-COVID < Post-COVID < COVID,Nie
+Ryzyko MVP,W1 COVID bez marca 2020,Pre-COVID < COVID < Post-COVID,Tak
+Ryzyko MVP,W2 start COVID -21,Pre-COVID < Post-COVID < COVID,Nie
+Ryzyko MVP,W3 start COVID +21,Pre-COVID < COVID < Post-COVID,Tak
+Ryzyko MVP,W4 start Post -21,Pre-COVID < Post-COVID < COVID,Nie
+Ryzyko MVP,W5 start Post +21,Pre-COVID < Post-COVID < COVID,Nie
+Energia MVP,Bazowy,COVID < Pre-COVID < Post-COVID,Nie
+Energia MVP,W1 COVID bez marca 2020,COVID < Pre-COVID < Post-COVID,Nie
+Energia MVP,W2 start COVID -21,COVID < Pre-COVID < Post-COVID,Nie
+Energia MVP,W3 start COVID +21,COVID < Pre-COVID < Post-COVID,Nie
+Energia MVP,W4 start Post -21,COVID < Pre-COVID < Post-COVID,Nie
+Energia MVP,W5 start Post +21,COVID < Pre-COVID < Post-COVID,Nie
+Energia MSR,Bazowy,Pre-COVID < COVID < Post-COVID,Nie
+Energia MSR,W1 COVID bez marca 2020,Pre-COVID < COVID < Post-COVID,Nie
+Energia MSR,W2 start COVID -21,Pre-COVID < COVID < Post-COVID,Nie
+Energia MSR,W3 start COVID +21,Pre-COVID < COVID < Post-COVID,Nie
+Energia MSR,W4 start Post -21,Pre-COVID < COVID < Post-COVID,Nie
+Energia MSR,W5 start Post +21,Pre-COVID < COVID < Post-COVID,Nie

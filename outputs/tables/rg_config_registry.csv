@@ -1,0 +1,11 @@
+Nr,Konfiguracja,Ustalona
+1,"Główna: klasyczna kowariancja, Rf reżimu",przed wynikami
+2,MSR przy wspólnym Rf (całe okno),przed wynikami
+3,Ledoit-Wolf per reżim,przed wynikami
+4,"Bootstrap blokowy, blok 21",przed wynikami
+5,"Bootstrap blokowy, blok 63 (kontrola)",przed wynikami
+6,W1 COVID bez marca 2020,przed wynikami
+7,W2 start COVID -21 sesji,przed wynikami
+8,W3 start COVID +21 sesji,przed wynikami
+9,W4 start Post-COVID -21 sesji,przed wynikami
+10,W5 start Post-COVID +21 sesji,przed wynikami
